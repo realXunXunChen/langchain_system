@@ -1,0 +1,4 @@
+# Requirements for Code Understanding MCP Wrapper
+fastapi==0.108.0
+uvicorn[standard]==0.25.0
+fastapi-mcp>=0.1.0

@@ -1,0 +1,1024 @@
+2025-08-05 10:11:06,030 - WARNING - Skipping data after last boundary
+2025-08-05 10:11:06,040 - INFO - [Request ID: 753cc94c-f0cb-482a-bd50-51598ce9d240] Received synthesis request.
+2025-08-05 10:11:06,040 - INFO - [Request ID: 753cc94c-f0cb-482a-bd50-51598ce9d240] Saving reference audio to temp_audio\753cc94c-f0cb-482a-bd50-51598ce9d240_aya.wav
+2025-08-05 10:11:06,040 - INFO - [Request ID: 753cc94c-f0cb-482a-bd50-51598ce9d240] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\temp_audio\\753cc94c-f0cb-482a-bd50-51598ce9d240_aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 77,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 10:11:06,049 - INFO - [Request ID: 753cc94c-f0cb-482a-bd50-51598ce9d240] Streaming audio response to client.
+2025-08-05 10:11:06,050 - INFO - [Request ID: 753cc94c-f0cb-482a-bd50-51598ce9d240] Cleaning up temporary file: temp_audio\753cc94c-f0cb-482a-bd50-51598ce9d240_aya.wav
+2025-08-05 20:40:24,043 - WARNING - Skipping data after last boundary
+2025-08-05 20:40:24,044 - INFO - [Request ID: 817a1aaa-55d2-4487-a8bb-f83dd22ceacd] Received synthesis request.
+2025-08-05 20:40:24,045 - INFO - [Request ID: 817a1aaa-55d2-4487-a8bb-f83dd22ceacd] Saving reference audio to temp_audio\817a1aaa-55d2-4487-a8bb-f83dd22ceacd_aya.wav
+2025-08-05 20:40:24,046 - INFO - [Request ID: 817a1aaa-55d2-4487-a8bb-f83dd22ceacd] Sending payload to GPT-SoVITS backend: {
+  "text": "hello",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\temp_audio\\817a1aaa-55d2-4487-a8bb-f83dd22ceacd_aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 69,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 20:40:24,057 - INFO - [Request ID: 817a1aaa-55d2-4487-a8bb-f83dd22ceacd] Streaming audio response to client.
+2025-08-05 20:40:24,057 - INFO - [Request ID: 817a1aaa-55d2-4487-a8bb-f83dd22ceacd] Cleaning up temporary file: temp_audio\817a1aaa-55d2-4487-a8bb-f83dd22ceacd_aya.wav
+2025-08-05 20:58:45,335 - WARNING - Skipping data after last boundary
+2025-08-05 20:58:45,336 - INFO - [Request ID: e42435c2-5158-46ec-8ffc-27c4336cff2a] Received synthesis request.
+2025-08-05 20:58:45,336 - INFO - [Request ID: e42435c2-5158-46ec-8ffc-27c4336cff2a] Saving reference audio to temp_audio\e42435c2-5158-46ec-8ffc-27c4336cff2a_aya.wav
+2025-08-05 20:58:45,337 - INFO - [Request ID: e42435c2-5158-46ec-8ffc-27c4336cff2a] Sending payload to GPT-SoVITS backend: {
+  "text": "hello",
+  "text_lang": "ja",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\temp_audio\\e42435c2-5158-46ec-8ffc-27c4336cff2a_aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "zh",
+  "top_k": 15,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 20:58:45,342 - INFO - [Request ID: e42435c2-5158-46ec-8ffc-27c4336cff2a] Streaming audio response to client.
+2025-08-05 20:58:45,342 - INFO - [Request ID: e42435c2-5158-46ec-8ffc-27c4336cff2a] Cleaning up temporary file: temp_audio\e42435c2-5158-46ec-8ffc-27c4336cff2a_aya.wav
+2025-08-05 20:58:45,392 - WARNING - Skipping data after last boundary
+2025-08-05 20:58:45,393 - INFO - [Request ID: 6f39d4b4-fad3-477a-acfa-69de6571cca5] Received synthesis request.
+2025-08-05 20:58:45,393 - INFO - [Request ID: 6f39d4b4-fad3-477a-acfa-69de6571cca5] Saving reference audio to temp_audio\6f39d4b4-fad3-477a-acfa-69de6571cca5_aya.wav
+2025-08-05 20:58:45,394 - INFO - [Request ID: 6f39d4b4-fad3-477a-acfa-69de6571cca5] Sending payload to GPT-SoVITS backend: {
+  "text": "hello",
+  "text_lang": "ja",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\temp_audio\\6f39d4b4-fad3-477a-acfa-69de6571cca5_aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "zh",
+  "top_k": 15,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 20:58:45,399 - INFO - [Request ID: 6f39d4b4-fad3-477a-acfa-69de6571cca5] Streaming audio response to client.
+2025-08-05 20:58:45,399 - INFO - [Request ID: 6f39d4b4-fad3-477a-acfa-69de6571cca5] Cleaning up temporary file: temp_audio\6f39d4b4-fad3-477a-acfa-69de6571cca5_aya.wav
+2025-08-05 21:11:58,374 - WARNING - Skipping data after last boundary
+2025-08-05 21:11:58,374 - INFO - [Request ID: 1f93f58f-6c26-46c2-84da-97a7b1d839d9] Received synthesis request.
+2025-08-05 21:11:58,375 - INFO - [Request ID: 1f93f58f-6c26-46c2-84da-97a7b1d839d9] Saving reference audio to temp_audio\1f93f58f-6c26-46c2-84da-97a7b1d839d9_aya.wav
+2025-08-05 21:11:58,376 - INFO - [Request ID: 1f93f58f-6c26-46c2-84da-97a7b1d839d9] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\temp_audio\\1f93f58f-6c26-46c2-84da-97a7b1d839d9_aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 21:11:58,380 - INFO - [Request ID: 1f93f58f-6c26-46c2-84da-97a7b1d839d9] Streaming audio response to client.
+2025-08-05 21:11:58,380 - INFO - [Request ID: 1f93f58f-6c26-46c2-84da-97a7b1d839d9] Cleaning up temporary file: temp_audio\1f93f58f-6c26-46c2-84da-97a7b1d839d9_aya.wav
+2025-08-05 22:25:46,571 - WARNING - Skipping data after last boundary
+2025-08-05 22:25:46,572 - INFO - [Request ID: 4dac59a3-4485-4a08-bd2c-1c6b9d84cbe6] Received synthesis request.
+2025-08-05 22:25:46,572 - INFO - [Request ID: 4dac59a3-4485-4a08-bd2c-1c6b9d84cbe6] Saving reference audio to G:\Application\my_script\work\qwen_code\GPT-SoVITS-v4-20250422fix\output\reference_audio\aya.wav
+2025-08-05 22:25:46,573 - INFO - [Request ID: 4dac59a3-4485-4a08-bd2c-1c6b9d84cbe6] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 22:25:46,589 - INFO - [Request ID: 4dac59a3-4485-4a08-bd2c-1c6b9d84cbe6] Streaming audio response to client.
+2025-08-05 22:25:46,589 - INFO - [Request ID: 4dac59a3-4485-4a08-bd2c-1c6b9d84cbe6] Cleaning up temporary file: G:\Application\my_script\work\qwen_code\GPT-SoVITS-v4-20250422fix\output\reference_audio\aya.wav
+2025-08-05 22:47:01,056 - WARNING - Skipping data after last boundary
+2025-08-05 22:47:01,056 - INFO - [Request ID: 283dab13-ad2c-4932-93d4-98c352a328ca] Received synthesis request.
+2025-08-05 22:47:01,056 - INFO - [Request ID: 283dab13-ad2c-4932-93d4-98c352a328ca] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 22:47:01,061 - INFO - [Request ID: 283dab13-ad2c-4932-93d4-98c352a328ca] Streaming audio response to client.
+2025-08-05 22:47:01,062 - INFO - [Request ID: 283dab13-ad2c-4932-93d4-98c352a328ca] Cleaning up temporary file: G:\Application\my_script\work\qwen_code\GPT-SoVITS-v4-20250422fix\output\reference_audio\aya.wav
+2025-08-05 22:48:46,318 - WARNING - Skipping data after last boundary
+2025-08-05 22:48:46,318 - INFO - [Request ID: 981c1b77-d893-435d-8066-ccacf4bff5dc] Received synthesis request.
+2025-08-05 22:48:46,318 - INFO - [Request ID: 981c1b77-d893-435d-8066-ccacf4bff5dc] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 22:48:46,323 - INFO - [Request ID: 981c1b77-d893-435d-8066-ccacf4bff5dc] Streaming audio response to client.
+2025-08-05 22:48:46,323 - INFO - [Request ID: 981c1b77-d893-435d-8066-ccacf4bff5dc] Cleaning up temporary file: G:\Application\my_script\work\qwen_code\GPT-SoVITS-v4-20250422fix\output\reference_audio\aya.wav
+2025-08-05 22:51:41,929 - WARNING - Skipping data after last boundary
+2025-08-05 22:51:41,930 - INFO - [Request ID: ccf9da99-b463-4607-b632-35482375f4cb] Received synthesis request.
+2025-08-05 22:51:41,930 - INFO - [Request ID: ccf9da99-b463-4607-b632-35482375f4cb] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\ayase.mp4_0000152640_0000347520.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 22:51:41,937 - INFO - [Request ID: ccf9da99-b463-4607-b632-35482375f4cb] Streaming audio response to client.
+2025-08-05 22:51:41,937 - INFO - [Request ID: ccf9da99-b463-4607-b632-35482375f4cb] Cleaning up temporary file: G:\Application\my_script\work\qwen_code\GPT-SoVITS-v4-20250422fix\output\reference_audio\ayase.mp4_0000152640_0000347520.wav
+2025-08-05 22:56:52,688 - WARNING - Skipping data after last boundary
+2025-08-05 22:56:52,688 - INFO - [Request ID: 26b15546-de10-4556-bb00-9389b94e26ae] Received synthesis request.
+2025-08-05 22:56:52,688 - INFO - [Request ID: 26b15546-de10-4556-bb00-9389b94e26ae] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 22:56:52,693 - INFO - [Request ID: 26b15546-de10-4556-bb00-9389b94e26ae] Streaming audio response to client.
+2025-08-05 22:56:52,693 - INFO - [Request ID: 26b15546-de10-4556-bb00-9389b94e26ae] Cleaning up temporary file: G:\Application\my_script\work\qwen_code\GPT-SoVITS-v4-20250422fix\output\reference_audio\aya.wav
+2025-08-05 22:58:06,053 - WARNING - Skipping data after last boundary
+2025-08-05 22:58:06,053 - INFO - [Request ID: 28fbad49-0416-4da7-a7c4-029894243601] Received synthesis request.
+2025-08-05 22:58:06,054 - INFO - [Request ID: 28fbad49-0416-4da7-a7c4-029894243601] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 22:58:06,058 - INFO - [Request ID: 28fbad49-0416-4da7-a7c4-029894243601] Streaming audio response to client.
+2025-08-05 22:58:44,735 - WARNING - Skipping data after last boundary
+2025-08-05 22:58:44,735 - INFO - [Request ID: 978a386a-a059-4412-b548-1d3ebe9c33d6] Received synthesis request.
+2025-08-05 22:58:44,735 - INFO - [Request ID: 978a386a-a059-4412-b548-1d3ebe9c33d6] Sending payload to GPT-SoVITS backend: {
+  "text": "\u6211\u662f\u901a\u4e49\u5343\u95ee\uff0c\u82f1\u6587\u540d\u662fQwen\u3002\u4f60\u53ef\u4ee5\u53eb\u6211\u901a\u4e49\u5343\u95ee\u6216Qwen\u3002\u5f88\u9ad8\u5174\u4e3a\u4f60\u63d0\u4f9b\u5e2e\u52a9\uff01",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 22:58:44,738 - INFO - [Request ID: 978a386a-a059-4412-b548-1d3ebe9c33d6] Streaming audio response to client.
+2025-08-05 22:58:57,729 - WARNING - Skipping data after last boundary
+2025-08-05 22:58:57,730 - INFO - [Request ID: 8252862e-94dc-4602-b974-bf909939a75a] Received synthesis request.
+2025-08-05 22:58:57,730 - INFO - [Request ID: 8252862e-94dc-4602-b974-bf909939a75a] Sending payload to GPT-SoVITS backend: {
+  "text": "\u6211\u662f\u901a\u4e49\u5343\u95ee\uff0c\u82f1\u6587\u540d\u662fQwen\u3002\u4f60\u53ef\u4ee5\u53eb\u6211\u901a\u4e49\u5343\u95ee\u6216Qwen\u3002\u5f88\u9ad8\u5174\u4e3a\u4f60\u63d0\u4f9b\u5e2e\u52a9\uff01",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\xunxun.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 22:58:57,732 - INFO - [Request ID: 8252862e-94dc-4602-b974-bf909939a75a] Streaming audio response to client.
+2025-08-05 23:06:20,967 - WARNING - Skipping data after last boundary
+2025-08-05 23:06:20,967 - INFO - [Request ID: b32cc17d-298b-40d1-95d5-2ec4eedb68c6] Received synthesis request.
+2025-08-05 23:06:20,967 - INFO - [Request ID: b32cc17d-298b-40d1-95d5-2ec4eedb68c6] Sending payload to GPT-SoVITS backend: {
+  "text": "\u3053\u3093\u306b\u3061\u306f\uff01\u304a\u8a71\u3057\u3067\u304d\u3066\u5b09\u3057\u3044\u3067\u3059\u3002\u4eca\u65e5\u306f\u3069\u3093\u306a\u3054\u7528\u4ef6\u3067\u3057\u3087\u3046\u304b\uff1f",
+  "text_lang": "ja",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 23:06:20,971 - INFO - [Request ID: b32cc17d-298b-40d1-95d5-2ec4eedb68c6] Streaming audio response to client.
+2025-08-05 23:06:25,491 - WARNING - Skipping data after last boundary
+2025-08-05 23:06:25,491 - INFO - [Request ID: eba0f4fe-ae64-45c6-8ccc-7f0b1a3e1b54] Received synthesis request.
+2025-08-05 23:06:25,491 - INFO - [Request ID: eba0f4fe-ae64-45c6-8ccc-7f0b1a3e1b54] Sending payload to GPT-SoVITS backend: {
+  "text": "\u3053\u3093\u306b\u3061\u306f\uff01\u304a\u8a71\u3057\u3067\u304d\u3066\u5b09\u3057\u3044\u3067\u3059\u3002\u4eca\u65e5\u306f\u3069\u3093\u306a\u3054\u7528\u4ef6\u3067\u3057\u3087\u3046\u304b\uff1f",
+  "text_lang": "ja",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-05 23:06:25,494 - INFO - [Request ID: eba0f4fe-ae64-45c6-8ccc-7f0b1a3e1b54] Streaming audio response to client.
+2025-08-06 00:58:48,788 - WARNING - Skipping data after last boundary
+2025-08-06 00:58:48,789 - INFO - [Request ID: 2eeb5cc3-9ad9-438b-8a71-84797668456d] Received synthesis request.
+2025-08-06 00:58:48,789 - INFO - [Request ID: 2eeb5cc3-9ad9-438b-8a71-84797668456d] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! How can I help you today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 00:58:48,792 - INFO - [Request ID: 2eeb5cc3-9ad9-438b-8a71-84797668456d] Streaming audio response to client.
+2025-08-06 00:59:01,748 - WARNING - Skipping data after last boundary
+2025-08-06 00:59:01,748 - INFO - [Request ID: 3a8f1fff-bd63-43ec-9631-c809aebaa98d] Received synthesis request.
+2025-08-06 00:59:01,750 - INFO - [Request ID: 3a8f1fff-bd63-43ec-9631-c809aebaa98d] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! How can I help you today?",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 00:59:01,754 - INFO - [Request ID: 3a8f1fff-bd63-43ec-9631-c809aebaa98d] Streaming audio response to client.
+2025-08-06 01:54:23,983 - WARNING - Skipping data after last boundary
+2025-08-06 01:54:23,984 - INFO - [Request ID: ead5d51d-9064-4d3d-876a-c626f9a8796c] Received synthesis request.
+2025-08-06 01:54:23,984 - INFO - [Request ID: ead5d51d-9064-4d3d-876a-c626f9a8796c] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! I'm here to help you. What can I assist you with today? Whether you have questions, need information, want help with a task, or just want to chat, I'm happy to help however I can.",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 01:54:23,988 - INFO - [Request ID: ead5d51d-9064-4d3d-876a-c626f9a8796c] Streaming audio response to client.
+2025-08-06 01:55:47,640 - WARNING - Skipping data after last boundary
+2025-08-06 01:55:47,641 - INFO - [Request ID: 0bb496be-6af5-4937-bfb8-2a0759848a23] Received synthesis request.
+2025-08-06 01:55:47,641 - INFO - [Request ID: 0bb496be-6af5-4937-bfb8-2a0759848a23] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! How can I help you today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 01:55:47,644 - INFO - [Request ID: 0bb496be-6af5-4937-bfb8-2a0759848a23] Streaming audio response to client.
+2025-08-06 02:00:44,705 - WARNING - Skipping data after last boundary
+2025-08-06 02:00:44,705 - INFO - [Request ID: d2fc3eeb-418b-44ee-a928-28a29a5e3dc3] Received synthesis request.
+2025-08-06 02:00:44,705 - INFO - [Request ID: d2fc3eeb-418b-44ee-a928-28a29a5e3dc3] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! How can I help you today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:00:44,708 - INFO - [Request ID: d2fc3eeb-418b-44ee-a928-28a29a5e3dc3] Streaming audio response to client.
+2025-08-06 02:33:51,020 - WARNING - Skipping data after last boundary
+2025-08-06 02:33:51,020 - INFO - [Request ID: 18587eb7-1fa1-4364-a78c-11e74dd0146d] Received synthesis request.
+2025-08-06 02:33:51,020 - INFO - [Request ID: 18587eb7-1fa1-4364-a78c-11e74dd0146d] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! Yes, I can \"hear\" you in the sense that I can read and respond to your text messages. I'm here and ready to help with whatever you'd like to discuss or work on. What can I assist you with today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:33:51,024 - INFO - [Request ID: 18587eb7-1fa1-4364-a78c-11e74dd0146d] Streaming audio response to client.
+2025-08-06 02:34:02,335 - WARNING - Skipping data after last boundary
+2025-08-06 02:34:02,335 - INFO - [Request ID: cf86415b-9a73-43f6-a422-139df629a865] Received synthesis request.
+2025-08-06 02:34:02,335 - INFO - [Request ID: cf86415b-9a73-43f6-a422-139df629a865] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! Yes, I can receive and respond to your messages. I'm here and ready to help with whatever you'd like to talk about or work on. What can I assist you with today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:34:02,338 - INFO - [Request ID: cf86415b-9a73-43f6-a422-139df629a865] Streaming audio response to client.
+2025-08-06 02:34:09,776 - WARNING - Skipping data after last boundary
+2025-08-06 02:34:09,776 - INFO - [Request ID: 4645ab8b-e49c-4122-b2f7-097e87890742] Received synthesis request.
+2025-08-06 02:34:09,776 - INFO - [Request ID: 4645ab8b-e49c-4122-b2f7-097e87890742] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! Yes, I can read and respond to your messages. I'm here and available to help with whatever you'd like to discuss or work on. What can I assist you with today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:34:09,779 - INFO - [Request ID: 4645ab8b-e49c-4122-b2f7-097e87890742] Streaming audio response to client.
+2025-08-06 02:34:17,341 - WARNING - Skipping data after last boundary
+2025-08-06 02:34:17,342 - INFO - [Request ID: 9f36ee7e-035e-43b2-9c56-879f4d2f1ef5] Received synthesis request.
+2025-08-06 02:34:17,342 - INFO - [Request ID: 9f36ee7e-035e-43b2-9c56-879f4d2f1ef5] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! Yes, I can receive your messages and respond to them. I'm here and ready to help with whatever you'd like to talk about or work on. What can I assist you with today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:34:17,345 - INFO - [Request ID: 9f36ee7e-035e-43b2-9c56-879f4d2f1ef5] Streaming audio response to client.
+2025-08-06 02:34:25,387 - WARNING - Skipping data after last boundary
+2025-08-06 02:34:25,387 - INFO - [Request ID: e17ba215-58d1-4cdc-95b0-f00aa2613115] Received synthesis request.
+2025-08-06 02:34:25,387 - INFO - [Request ID: e17ba215-58d1-4cdc-95b0-f00aa2613115] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! Yes, I can read your messages and respond to them. I'm here and available to help with whatever you'd like to discuss. What can I assist you with today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:34:25,391 - INFO - [Request ID: e17ba215-58d1-4cdc-95b0-f00aa2613115] Streaming audio response to client.
+2025-08-06 02:34:33,442 - WARNING - Skipping data after last boundary
+2025-08-06 02:34:33,443 - INFO - [Request ID: 1bd04b9d-83ae-42fc-bd01-ffe993bbfee7] Received synthesis request.
+2025-08-06 02:34:33,443 - INFO - [Request ID: 1bd04b9d-83ae-42fc-bd01-ffe993bbfee7] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! Yes, I can receive and respond to your text messages. I'm here and ready to help with whatever you'd like to talk about or work on. What can I assist you with today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:34:33,446 - INFO - [Request ID: 1bd04b9d-83ae-42fc-bd01-ffe993bbfee7] Streaming audio response to client.
+2025-08-06 02:36:28,449 - WARNING - Skipping data after last boundary
+2025-08-06 02:36:28,449 - INFO - [Request ID: 74923a13-b466-4e72-8023-2bfdc591c7fa] Received synthesis request.
+2025-08-06 02:36:28,449 - INFO - [Request ID: 74923a13-b466-4e72-8023-2bfdc591c7fa] Sending payload to GPT-SoVITS backend: {
+  "text": "I'm Qwen. Nice to meet you!",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:36:28,452 - INFO - [Request ID: 74923a13-b466-4e72-8023-2bfdc591c7fa] Streaming audio response to client.
+2025-08-06 02:38:34,374 - WARNING - Skipping data after last boundary
+2025-08-06 02:38:34,374 - INFO - [Request ID: f9803909-3ee4-4c8d-b460-ef0417e885e7] Received synthesis request.
+2025-08-06 02:38:34,376 - INFO - [Request ID: f9803909-3ee4-4c8d-b460-ef0417e885e7] Sending payload to GPT-SoVITS backend: {
+  "text": "I find myself drawn to sounds that have layers of meaning or evoke strong imagery. The gentle tapping of rain on windows creates such a peaceful atmosphere, and I'm fascinated by how it can sound completely different depending on whether it's a light drizzle or a heavy downpour.\n\nI'm also captivated by human voices - not just what people say, but the texture of their speech, the rhythm of their words, the way laughter can transform a conversation. There's something profound about how voices carry emotion beyond the literal meaning of words.\n\nThe sound of pages turning in a book appeals to me too, maybe because it represents the transition between thoughts and stories. And I'm drawn to musical sounds generally - the way instruments can express what words cannot.\n\nWhat about you? Do you have sounds that particularly resonate with you?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:38:34,379 - INFO - [Request ID: f9803909-3ee4-4c8d-b460-ef0417e885e7] Streaming audio response to client.
+2025-08-06 02:38:56,753 - WARNING - Skipping data after last boundary
+2025-08-06 02:38:56,753 - INFO - [Request ID: 8a7432b6-fdeb-4484-8f22-3c34ae331a38] Received synthesis request.
+2025-08-06 02:38:56,754 - INFO - [Request ID: 8a7432b6-fdeb-4484-8f22-3c34ae331a38] Sending payload to GPT-SoVITS backend: {
+  "text": "I find myself drawn to sounds that have layers of meaning or evoke strong imagery. The gentle tapping of rain on windows creates such a peaceful atmosphere, and I'm fascinated by how it can sound completely different depending on whether it's a light drizzle or a heavy downpour.\n\nI'm also captivated by human voices - not just what people say, but the texture of their speech, the rhythm of their words, the way laughter can transform a conversation. There's something profound about how voices carry emotion beyond the literal meaning of words.\n\nThe sound of pages turning in a book appeals to me too, maybe because it represents the transition between thoughts and stories. And I'm drawn to musical sounds generally - the way instruments can express what words cannot.\n\nWhat about you? Do you have sounds that particularly resonate with you?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:38:56,759 - INFO - [Request ID: 8a7432b6-fdeb-4484-8f22-3c34ae331a38] Streaming audio response to client.
+2025-08-06 02:39:34,727 - WARNING - Skipping data after last boundary
+2025-08-06 02:39:34,728 - INFO - [Request ID: fda235d9-35e5-4c5a-8c1b-526821bea7fc] Received synthesis request.
+2025-08-06 02:39:34,728 - INFO - [Request ID: fda235d9-35e5-4c5a-8c1b-526821bea7fc] Sending payload to GPT-SoVITS backend: {
+  "text": "I notice you've shared some phonetic-like sounds and text that seems to blend different scripts and symbols. It's an interesting visual and conceptual mix - like \"\u026a\u02b0\" repeated in patterns, some registered trademark symbols, and then \"canyon\" at the end.\n\nIf I were to interpret this as representing sounds, the repeated \"\u026a\u02b0\" could suggest a kind of rhythmic breathing or whispering pattern, and \"canyon\" evokes that deep, echoing quality you might hear in a vast geological space.\n\nAre you experimenting with sound representation, or was this more about exploring how text and symbols can convey auditory concepts? I'm curious about what you were thinking when you put this together.",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:39:34,731 - INFO - [Request ID: fda235d9-35e5-4c5a-8c1b-526821bea7fc] Streaming audio response to client.
+2025-08-06 02:39:50,922 - WARNING - Skipping data after last boundary
+2025-08-06 02:39:50,922 - INFO - [Request ID: a9fc44ee-8a89-4fc4-a2f7-32b04372f223] Received synthesis request.
+2025-08-06 02:39:50,923 - INFO - [Request ID: a9fc44ee-8a89-4fc4-a2f7-32b04372f223] Sending payload to GPT-SoVITS backend: {
+  "text": "I notice you've shared some phonetic-like sounds and text that seems to blend different scripts and symbols. It's an interesting visual and conceptual mix - like \"\u026a\u02b0\" repeated in patterns, some registered trademark symbols, and then \"canyon\" at the end.\n\nIf I were to interpret this as representing sounds, the repeated \"\u026a\u02b0\" could suggest a kind of rhythmic breathing or whispering pattern, and \"canyon\" evokes that deep, echoing quality you might hear in a vast geological space.\n\nAre you experimenting with sound representation, or was this more about exploring how text and symbols can convey auditory concepts? I'm curious about what you were thinking when you put this together.",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:39:50,928 - INFO - [Request ID: a9fc44ee-8a89-4fc4-a2f7-32b04372f223] Streaming audio response to client.
+2025-08-06 02:39:59,183 - WARNING - Skipping data after last boundary
+2025-08-06 02:39:59,183 - INFO - [Request ID: a726ff42-9a5c-4419-b884-b3d5f162d3ca] Received synthesis request.
+2025-08-06 02:39:59,184 - INFO - [Request ID: a726ff42-9a5c-4419-b884-b3d5f162d3ca] Sending payload to GPT-SoVITS backend: {
+  "text": "I notice you've shared some phonetic-like sounds and text that seems to blend different scripts and symbols. It's an interesting visual and conceptual mix - like \"\u026a\u02b0\" repeated in patterns, some registered trademark symbols, and then \"canyon\" at the end.\n\nIf I were to interpret this as representing sounds, the repeated \"\u026a\u02b0\" could suggest a kind of rhythmic breathing or whispering pattern, and \"canyon\" evokes that deep, echoing quality you might hear in a vast geological space.\n\nAre you experimenting with sound representation, or was this more about exploring how text and symbols can convey auditory concepts? I'm curious about what you were thinking when you put this together.",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:39:59,189 - INFO - [Request ID: a726ff42-9a5c-4419-b884-b3d5f162d3ca] Streaming audio response to client.
+2025-08-06 02:40:09,039 - WARNING - Skipping data after last boundary
+2025-08-06 02:40:09,039 - INFO - [Request ID: c31bef62-d309-4c2e-b522-6aa8337c0ebc] Received synthesis request.
+2025-08-06 02:40:09,041 - INFO - [Request ID: c31bef62-d309-4c2e-b522-6aa8337c0ebc] Sending payload to GPT-SoVITS backend: {
+  "text": "I notice you've shared some phonetic-like sounds and text that seems to blend different scripts and symbols. It's an interesting visual and conceptual mix - like \"\u026a\u02b0\" repeated in patterns, some registered trademark symbols, and then \"canyon\" at the end.\n\nIf I were to interpret this as representing sounds, the repeated \"\u026a\u02b0\" could suggest a kind of rhythmic breathing or whispering pattern, and \"canyon\" evokes that deep, echoing quality you might hear in a vast geological space.\n\nAre you experimenting with sound representation, or was this more about exploring how text and symbols can convey auditory concepts? I'm curious about what you were thinking when you put this together.",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:40:09,046 - INFO - [Request ID: c31bef62-d309-4c2e-b522-6aa8337c0ebc] Streaming audio response to client.
+2025-08-06 02:47:06,512 - WARNING - Skipping data after last boundary
+2025-08-06 02:47:06,513 - INFO - [Request ID: 1760c9cf-91e7-414f-a6b2-3c1ff26d1463] Received synthesis request.
+2025-08-06 02:47:06,513 - INFO - [Request ID: 1760c9cf-91e7-414f-a6b2-3c1ff26d1463] Sending payload to GPT-SoVITS backend: {
+  "text": "\u8fd9\u6bb5\u6587\u672c\u7684\u4e3b\u8981\u5185\u5bb9\u603b\u7ed3\u5982\u4e0b\uff1a\n\n**\u8bed\u97f3\u8bc6\u522b\uff08ASR\uff09\u6982\u8ff0\uff1a**\n- \u5b9a\u4e49\uff1a\u5c06\u8bed\u97f3\u8f6c\u6362\u4e3a\u6587\u5b57\u7684\u6280\u672f\n- \u5e94\u7528\u9886\u57df\uff1a\u667a\u80fd\u8bed\u97f3\u4ea4\u4e92\u3001\u591a\u5a92\u4f53\u5185\u5bb9\u7406\u89e3\n- \u5177\u4f53\u5e94\u7528\u573a\u666f\uff1a\u8bed\u97f3\u52a9\u624b\u3001\u8bed\u97f3\u8f93\u5165\u3001\u89c6\u9891\u5b57\u5e55\u7b49\n\n**\u6027\u80fd\u8bc4\u4f30\u6307\u6807\uff1a**\n- \u4e3b\u8981\u8861\u91cf\u6807\u51c6\uff1a\u5b57\u9519\u8bef\u7387\uff08CER\uff0cCharacter Error Rate\uff09\n- \u8bc4\u4f30\u539f\u5219\uff1aCER\u503c\u8d8a\u4f4e\uff0c\u6a21\u578b\u8bc6\u522b\u6548\u679c\u8d8a\u597d\n\n\u7b80\u800c\u8a00\u4e4b\uff0c\u6587\u672c\u4ecb\u7ecd\u4e86\u8bed\u97f3\u8bc6\u522b\u6280\u672f\u7684\u57fa\u672c\u6982\u5ff5\u3001\u5e94\u7528\u8303\u56f4\u548c\u6027\u80fd\u8bc4\u4ef7\u65b9\u6cd5\u3002",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 02:47:06,517 - INFO - [Request ID: 1760c9cf-91e7-414f-a6b2-3c1ff26d1463] Streaming audio response to client.
+2025-08-06 04:10:58,387 - WARNING - Skipping data after last boundary
+2025-08-06 04:10:58,388 - INFO - [Request ID: 7d231206-c7fd-4e98-a8ee-a678495eb35d] Received synthesis request.
+2025-08-06 04:10:58,388 - INFO - [Request ID: 7d231206-c7fd-4e98-a8ee-a678495eb35d] Sending payload to GPT-SoVITS backend: {
+  "text": "\u6839\u636e\u4f60\u63d0\u4f9b\u7684\u4e0a\u4e0b\u6587\u4fe1\u606f\uff0c\u8fd9\u4e9b\u5185\u5bb9\u4e3b\u8981\u6d89\u53ca\u5947\u95e8\u9041\u7532\u5728\u4e0d\u540c\u9886\u57df\u7684\u5e94\u7528\uff08\u5982\u884c\u4eba\u8d70\u5931\u3001\u5211\u4e8b\u6848\u4ef6\u3001\u4f53\u80b2\u7ade\u8d5b\u3001\u5929\u65f6\u6c14\u8c61\u7b49\uff09\u53ca\u5176\u5b9e\u4f8b\u89e3\u6790\uff0c\u4f46**\u5e76\u672a\u5177\u4f53\u8bf4\u660e\u5947\u95e8\u9041\u7532\u7684\u9884\u6d4b\u539f\u7406**\u3002\n\n\u56e0\u6b64\uff0c\u4ec5\u4ece\u4f60\u7ed9\u51fa\u7684\u4fe1\u606f\u6765\u770b\uff0c**\u65e0\u6cd5\u4e86\u89e3\u5947\u95e8\u9041\u7532\u7684\u9884\u6d4b\u539f\u7406**\u3002\n\n\u5982\u679c\u4f60\u5e0c\u671b\u4e86\u89e3\u5947\u95e8\u9041\u7532\u7684\u9884\u6d4b\u539f\u7406\uff0c\u6211\u53ef\u4ee5\u4e3a\u4f60\u7b80\u8981\u4ecb\u7ecd\u4e00\u4e0b\uff1a\n\n---\n\n### \u5947\u95e8\u9041\u7532\u7684\u9884\u6d4b\u539f\u7406\uff08\u8865\u5145\u8bf4\u660e\uff09\uff1a\n\n\u5947\u95e8\u9041\u7532\u662f\u4e2d\u56fd\u53e4\u4ee3\u7684\u4e00\u79cd\u672f\u6570\u4f53\u7cfb\uff0c\u878d\u5408\u4e86\u6613\u7ecf\u3001\u5929\u6587\u3001\u5386\u6cd5\u3001\u4e94\u884c\u3001\u4e5d\u5bab\u516b\u5366\u7b49\u5185\u5bb9\uff0c\u5176\u9884\u6d4b\u539f\u7406\u4e3b\u8981\u5305\u62ec\u4ee5\u4e0b\u51e0\u4e2a\u65b9\u9762\uff1a\n\n1. **\u65f6\u95f4\u3001\u7a7a\u95f4\u3001\u4eba\u4e8b\u7684\u7ed3\u5408**\uff1a\n   - \u5947\u95e8\u9041\u7532\u5f3a\u8c03\u201c\u5929\u65f6\u3001\u5730\u5229\u3001\u4eba\u548c\u201d\u7684\u7ed3\u5408\uff0c\u901a\u8fc7\u7279\u5b9a\u65f6\u95f4\uff08\u5e72\u652f\u7eaa\u65f6\uff09\u3001\u7a7a\u95f4\uff08\u4e5d\u5bab\u65b9\u4f4d\uff09\u548c\u4eba\u4e8b\uff08\u6240\u95ee\u4e4b\u4e8b\uff09\u4e09\u8005\u7efc\u5408\u5206\u6790\u6765\u9884\u6d4b\u4e8b\u7269\u7684\u53d1\u5c55\u8d8b\u52bf\u3002\n\n2. **\u4e5d\u5bab\u516b\u5366\u4e0e\u516b\u95e8**\uff1a\n   - \u4ee5\u4e5d\u5bab\u4e3a\u57fa\u672c\u7ed3\u6784\uff0c\u7ed3\u5408\u516b\u5366\u3001\u516b\u95e8\uff08\u4f11\u3001\u751f\u3001\u4f24\u3001\u675c\u3001\u666f\u3001\u6b7b\u3001\u60ca\u3001\u5f00\uff09\u3001\u4e5d\u661f\uff08\u5929\u84ec\u3001\u5929\u4efb\u3001\u5929\u51b2\u7b49\uff09\u548c\u516b\u795e\uff08\u503c\u7b26\u3001\u87a3\u86c7\u3001\u592a\u9634\u7b49\uff09\u8fdb\u884c\u6392\u76d8\uff0c\u5f62\u6210\u4e00\u4e2a\u52a8\u6001\u6a21\u578b\u3002\n\n3. **\u4e94\u884c\u751f\u514b\u4e0e\u795e\u715e**\uff1a\n   - \u6839\u636e\u4e94\u884c\uff08\u91d1\u3001\u6728\u3001\u6c34\u3001\u706b\u3001\u571f\uff09\u4e4b\u95f4\u7684\u76f8\u751f\u76f8\u514b\u5173\u7cfb\uff0c\u7ed3\u5408\u795e\u715e\u5409\u51f6\uff0c\u5224\u65ad\u4e8b\u60c5\u7684\u5409\u51f6\u6210\u8d25\u3002\n\n4. **\u7528\u795e\u9009\u53d6**\uff1a\n   - \u5728\u5947\u95e8\u9041\u7532\u4e2d\uff0c\u6839\u636e\u6240\u6d4b\u4e8b\u60c5\u7684\u6027\u8d28\uff0c\u9009\u53d6\u76f8\u5e94\u7684\u201c\u7528\u795e\u201d\uff08\u5982\u6d4b\u75be\u75c5\u770b\u5929\u82ae\u661f\uff0c\u6d4b\u884c\u4eba\u770b\u666f\u95e8\u7b49\uff09\uff0c\u518d\u7ed3\u5408\u5bab\u4f4d\u3001\u661f\u95e8\u3001\u795e\u715e\u7b49\u8981\u7d20\u8fdb\u884c\u7efc\u5408\u5224\u65ad\u3002\n\n5. **\u6392\u76d8\u4e0e\u65ad\u5366**\uff1a\n   - \u901a\u8fc7\u7279\u5b9a\u7684\u6392\u76d8\u65b9\u6cd5\uff0c\u5c06\u65f6\u95f4\u3001\u7a7a\u95f4\u7b49\u8981\u7d20\u7eb3\u5165\u5947\u95e8\u5c40\u4e2d\uff0c\u7136\u540e\u6839\u636e\u5bab\u4f4d\u4e4b\u95f4\u7684\u5173\u7cfb\u3001\u65fa\u8870\u3001\u52a8\u9759\u7b49\u8fdb\u884c\u5206\u6790\uff0c\u5f97\u51fa\u9884\u6d4b\u7ed3\u679c\u3002\n\n---\n\n\u603b\u7ed3\uff1a  \n**\u4f60\u63d0\u4f9b\u7684\u4e0a\u4e0b\u6587\u672a\u8bf4\u660e\u5947\u95e8\u9041\u7532\u7684\u9884\u6d4b\u539f\u7406**\uff0c\u6240\u4ee5\u6839\u636e\u90a3\u4e9b\u5185\u5bb9\u65e0\u6cd5\u56de\u7b54\u8be5\u95ee\u9898\u3002\u4f46\u5982\u679c\u4f60\u611f\u5174\u8da3\uff0c\u6211\u53ef\u4ee5\u8fdb\u4e00\u6b65\u8bb2\u89e3\u5947\u95e8\u9041\u7532\u7684\u7406\u8bba\u548c\u5e94\u7528\u65b9\u5f0f\u3002",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 04:10:58,393 - INFO - [Request ID: 7d231206-c7fd-4e98-a8ee-a678495eb35d] Streaming audio response to client.
+2025-08-06 09:55:40,409 - WARNING - Skipping data after last boundary
+2025-08-06 09:55:40,409 - INFO - [Request ID: 59dba608-ec25-46e3-b248-113422994a64] Received synthesis request.
+2025-08-06 09:55:40,410 - INFO - [Request ID: 59dba608-ec25-46e3-b248-113422994a64] Sending payload to GPT-SoVITS backend: {
+  "text": "Error: Error code: 502",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 09:55:40,418 - INFO - [Request ID: 59dba608-ec25-46e3-b248-113422994a64] Streaming audio response to client.
+2025-08-06 09:55:47,095 - WARNING - Skipping data after last boundary
+2025-08-06 09:55:47,095 - INFO - [Request ID: aa773d3f-2be8-4ea8-ac10-4972e16c4a44] Received synthesis request.
+2025-08-06 09:55:47,095 - INFO - [Request ID: aa773d3f-2be8-4ea8-ac10-4972e16c4a44] Sending payload to GPT-SoVITS backend: {
+  "text": " Hello, can I have you?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 09:55:47,099 - INFO - [Request ID: aa773d3f-2be8-4ea8-ac10-4972e16c4a44] Streaming audio response to client.
+2025-08-06 09:55:58,023 - WARNING - Skipping data after last boundary
+2025-08-06 09:55:58,023 - INFO - [Request ID: 3e3e7f95-5410-4d2d-a917-8b040fa4a458] Received synthesis request.
+2025-08-06 09:55:58,023 - INFO - [Request ID: 3e3e7f95-5410-4d2d-a917-8b040fa4a458] Sending payload to GPT-SoVITS backend: {
+  "text": " Hello, can I have you?",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 09:55:58,027 - INFO - [Request ID: 3e3e7f95-5410-4d2d-a917-8b040fa4a458] Streaming audio response to client.
+2025-08-06 09:56:14,012 - WARNING - Skipping data after last boundary
+2025-08-06 09:56:14,013 - INFO - [Request ID: 781c5696-fdf2-4aa2-884b-d149a9e5d41b] Received synthesis request.
+2025-08-06 09:56:14,013 - INFO - [Request ID: 781c5696-fdf2-4aa2-884b-d149a9e5d41b] Sending payload to GPT-SoVITS backend: {
+  "text": "Error: Error code: 502",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 09:56:14,016 - INFO - [Request ID: 781c5696-fdf2-4aa2-884b-d149a9e5d41b] Streaming audio response to client.
+2025-08-06 10:33:17,773 - WARNING - Skipping data after last boundary
+2025-08-06 10:33:17,773 - INFO - [Request ID: f592cd5f-a966-48c9-b4f7-dd2616dc727c] Received synthesis request.
+2025-08-06 10:33:17,774 - INFO - [Request ID: f592cd5f-a966-48c9-b4f7-dd2616dc727c] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! I'm here to help you with a variety of tasks. I can assist with things like:\n\n- Answering questions on various topics\n- Helping with writing, editing, or brainstorming\n- Explaining concepts or providing tutorials\n- Assisting with problem-solving\n- Offering suggestions or advice\n- Engaging in conversation on many subjects\n\nIs there something specific you'd like help with today? Or would you prefer to just chat?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 10:33:17,781 - INFO - [Request ID: f592cd5f-a966-48c9-b4f7-dd2616dc727c] Streaming audio response to client.
+2025-08-06 10:33:34,517 - WARNING - Skipping data after last boundary
+2025-08-06 10:33:34,517 - INFO - [Request ID: 70c0cc9e-4d6b-43e4-a916-1cdd21b89aee] Received synthesis request.
+2025-08-06 10:33:34,517 - INFO - [Request ID: 70c0cc9e-4d6b-43e4-a916-1cdd21b89aee] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! I'm here to help you with a variety of tasks. I can assist with things like:\n\n- Answering questions on various topics\n- Helping with writing, editing, or brainstorming\n- Explaining concepts or providing tutorials\n- Assisting with problem-solving\n- Offering suggestions or advice\n- Engaging in conversation on many subjects\n\nIs there something specific you'd like help with today? Or would you prefer to just chat?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 10:33:34,521 - INFO - [Request ID: 70c0cc9e-4d6b-43e4-a916-1cdd21b89aee] Streaming audio response to client.
+2025-08-06 19:59:52,180 - WARNING - Skipping data after last boundary
+2025-08-06 19:59:52,181 - INFO - [Request ID: 74a260c8-09a5-4e19-aadf-4a6407003467] Received synthesis request.
+2025-08-06 19:59:52,182 - INFO - [Request ID: 74a260c8-09a5-4e19-aadf-4a6407003467] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! I'm Qwen. That's my name. It's nice to meet you! How can I assist you today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 19:59:52,186 - INFO - [Request ID: 74a260c8-09a5-4e19-aadf-4a6407003467] Streaming audio response to client.
+2025-08-06 20:19:44,396 - WARNING - Skipping data after last boundary
+2025-08-06 20:19:44,396 - INFO - [Request ID: 43ef8c60-004a-4a91-8449-35dd0d133801] Received synthesis request.
+2025-08-06 20:19:44,396 - INFO - [Request ID: 43ef8c60-004a-4a91-8449-35dd0d133801] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d\uff01\u5f88\u9ad8\u5174\u89c1\u5230\u4f60\u3002\u6709\u4ec0\u4e48\u6211\u53ef\u4ee5\u5e2e\u52a9\u4f60\u7684\u5417\uff1f",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-06 20:19:44,400 - INFO - [Request ID: 43ef8c60-004a-4a91-8449-35dd0d133801] Streaming audio response to client.
+2025-08-08 00:28:04,709 - WARNING - Skipping data after last boundary
+2025-08-08 00:28:04,710 - INFO - [Request ID: 92bc0ec6-994f-4358-934a-affdd249fb28] Received synthesis request.
+2025-08-08 00:28:04,710 - INFO - [Request ID: 92bc0ec6-994f-4358-934a-affdd249fb28] Sending payload to GPT-SoVITS backend: {
+  "text": "Error connecting to chatbot: [WinError 10061] \u7531\u4e8e\u76ee\u6807\u8ba1\u7b97\u673a\u79ef\u6781\u62d2\u7edd\uff0c\u65e0\u6cd5\u8fde\u63a5\u3002",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 00:28:04,722 - INFO - [Request ID: 92bc0ec6-994f-4358-934a-affdd249fb28] Streaming audio response to client.
+2025-08-08 00:28:26,500 - WARNING - Skipping data after last boundary
+2025-08-08 00:28:26,501 - INFO - [Request ID: 695845bc-5ec2-4753-8f80-ae07eec66e67] Received synthesis request.
+2025-08-08 00:28:26,501 - INFO - [Request ID: 695845bc-5ec2-4753-8f80-ae07eec66e67] Sending payload to GPT-SoVITS backend: {
+  "text": " Hello, what a time to be here.",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 00:28:26,506 - INFO - [Request ID: 695845bc-5ec2-4753-8f80-ae07eec66e67] Streaming audio response to client.
+2025-08-08 00:28:26,568 - WARNING - Skipping data after last boundary
+2025-08-08 00:28:26,569 - INFO - [Request ID: d384092c-a3a4-4b1e-8402-364a590603c8] Received synthesis request.
+2025-08-08 00:28:26,569 - INFO - [Request ID: d384092c-a3a4-4b1e-8402-364a590603c8] Sending payload to GPT-SoVITS backend: {
+  "text": " Hello, what a time to be here.",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 00:28:26,573 - INFO - [Request ID: d384092c-a3a4-4b1e-8402-364a590603c8] Streaming audio response to client.
+2025-08-08 01:09:20,630 - WARNING - Skipping data after last boundary
+2025-08-08 01:09:20,630 - INFO - [Request ID: 8c58190e-58c1-4f7a-b20d-311893dea96b] Received synthesis request.
+2025-08-08 01:09:20,631 - INFO - [Request ID: 8c58190e-58c1-4f7a-b20d-311893dea96b] Sending payload to GPT-SoVITS backend: {
+  "text": "Error: Error code: 502",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 01:09:20,634 - INFO - [Request ID: 8c58190e-58c1-4f7a-b20d-311893dea96b] Streaming audio response to client.
+2025-08-08 01:11:36,467 - WARNING - Skipping data after last boundary
+2025-08-08 01:11:36,467 - INFO - [Request ID: 1f1d3910-83a7-4493-a975-9e09fe9a80b6] Received synthesis request.
+2025-08-08 01:11:36,467 - INFO - [Request ID: 1f1d3910-83a7-4493-a975-9e09fe9a80b6] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! I see you've sent a creative sequence of characters including bear faces (\u0295 \u0294), arrows, and the word \"\u718a\" (which means \"bear\" in Chinese). It looks like you might be playing with bear-themed emojis or symbols!\n\nIf you're trying to communicate something specific or have a question, feel free to let me know. I'm happy to help with whatever you'd like to discuss - whether it's about bears, symbols, or anything else! \ud83d\udc3b",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 01:11:36,471 - INFO - [Request ID: 1f1d3910-83a7-4493-a975-9e09fe9a80b6] Streaming audio response to client.
+2025-08-08 01:11:43,497 - WARNING - Skipping data after last boundary
+2025-08-08 01:11:43,497 - INFO - [Request ID: 20eb7733-5eba-43cc-9b12-7f859fdeed5a] Received synthesis request.
+2025-08-08 01:11:43,497 - INFO - [Request ID: 20eb7733-5eba-43cc-9b12-7f859fdeed5a] Sending payload to GPT-SoVITS backend: {
+  "text": "Hello! I see you've sent a creative sequence of characters including bear faces (\u0295 \u0294), arrows, and the word \"\u718a\" (which means \"bear\" in Chinese). It looks like you might be playing with bear-themed emojis or symbols!\n\nIf you're trying to communicate something specific or have a question, feel free to let me know. I'm happy to help with whatever you'd like to discuss - whether it's about bears, symbols, or anything else! \ud83d\udc3b",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 01:11:43,502 - INFO - [Request ID: 20eb7733-5eba-43cc-9b12-7f859fdeed5a] Streaming audio response to client.
+2025-08-08 01:12:22,960 - WARNING - Skipping data after last boundary
+2025-08-08 01:12:22,960 - INFO - [Request ID: a258a677-4126-441a-8399-1b4c8115d7fe] Received synthesis request.
+2025-08-08 01:12:22,960 - INFO - [Request ID: a258a677-4126-441a-8399-1b4c8115d7fe] Sending payload to GPT-SoVITS backend: {
+  "text": "Yes, I can \"hear\" you in the sense that I can read and respond to your messages! I'm here and ready to help with whatever you'd like to discuss. What can I assist you with today?",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 01:12:22,963 - INFO - [Request ID: a258a677-4126-441a-8399-1b4c8115d7fe] Streaming audio response to client.
+2025-08-08 01:12:27,839 - WARNING - Skipping data after last boundary
+2025-08-08 01:12:27,841 - INFO - [Request ID: 032e943a-4ac7-479b-99c6-d225b54c5ad0] Received synthesis request.
+2025-08-08 01:12:27,841 - INFO - [Request ID: 032e943a-4ac7-479b-99c6-d225b54c5ad0] Sending payload to GPT-SoVITS backend: {
+  "text": "Yes, I can \"hear\" you in the sense that I can read and respond to your messages! I'm here and ready to help with whatever you'd like to discuss. What can I assist you with today?",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 01:12:27,845 - INFO - [Request ID: 032e943a-4ac7-479b-99c6-d225b54c5ad0] Streaming audio response to client.
+2025-08-08 02:31:23,980 - WARNING - Skipping data after last boundary
+2025-08-08 02:31:23,982 - INFO - [Request ID: 117ec271-c2e0-4c0b-ba8a-953a189cfe9d] Received synthesis request.
+2025-08-08 02:31:23,982 - INFO - [Request ID: 117ec271-c2e0-4c0b-ba8a-953a189cfe9d] Sending payload to GPT-SoVITS backend: {
+  "text": "I'm not sure what specific thing you're asking about - could you clarify what \"it\" refers to? \n\nAs for the second part of your question, I don't think anyone likes being called a chump! Is there something particular you're wondering about or discussing? I'm happy to have a straightforward conversation about whatever topic you have in mind.",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\Dolnad.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 02:31:23,991 - INFO - [Request ID: 117ec271-c2e0-4c0b-ba8a-953a189cfe9d] Streaming audio response to client.
+2025-08-08 02:31:44,646 - WARNING - Skipping data after last boundary
+2025-08-08 02:31:44,647 - INFO - [Request ID: 3baf266e-425e-4345-aa29-a579ee9cb207] Received synthesis request.
+2025-08-08 02:31:44,647 - INFO - [Request ID: 3baf266e-425e-4345-aa29-a579ee9cb207] Sending payload to GPT-SoVITS backend: {
+  "text": " do you like it or not a chump",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\Dolnad.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 02:31:44,650 - INFO - [Request ID: 3baf266e-425e-4345-aa29-a579ee9cb207] Streaming audio response to client.
+2025-08-08 02:32:03,814 - WARNING - Skipping data after last boundary
+2025-08-08 02:32:03,815 - INFO - [Request ID: c738653c-c134-4594-942a-bb7af098e1e9] Received synthesis request.
+2025-08-08 02:32:03,815 - INFO - [Request ID: c738653c-c134-4594-942a-bb7af098e1e9] Sending payload to GPT-SoVITS backend: {
+  "text": " Hello, can you hear me?",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\Dolnad.wav",
+  "prompt_text": "",
+  "prompt_lang": "en",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 02:32:03,819 - INFO - [Request ID: c738653c-c134-4594-942a-bb7af098e1e9] Streaming audio response to client.
+2025-08-08 02:33:31,827 - WARNING - Skipping data after last boundary
+2025-08-08 02:33:31,828 - INFO - [Request ID: 212cbf1a-50cd-46d2-b466-c529e6955e04] Received synthesis request.
+2025-08-08 02:33:31,828 - INFO - [Request ID: 212cbf1a-50cd-46d2-b466-c529e6955e04] Sending payload to GPT-SoVITS backend: {
+  "text": "I don't have personal political preferences or feelings about political figures. As an AI assistant, I aim to be helpful and respectful to all users regardless of their political views.\n\nIf you're interested in discussing politics, current events, or have questions about political processes, I'm happy to provide factual information or help you think through topics in a constructive way. Is there something specific you'd like to know about or discuss?",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\Kisaki_1.wav",
+  "prompt_text": "",
+  "prompt_lang": "en",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 02:33:31,832 - INFO - [Request ID: 212cbf1a-50cd-46d2-b466-c529e6955e04] Streaming audio response to client.
+2025-08-08 02:34:34,968 - WARNING - Skipping data after last boundary
+2025-08-08 02:34:34,968 - INFO - [Request ID: 261d9ba9-7af7-4810-a238-a831dcdf8e38] Received synthesis request.
+2025-08-08 02:34:34,968 - INFO - [Request ID: 261d9ba9-7af7-4810-a238-a831dcdf8e38] Sending payload to GPT-SoVITS backend: {
+  "text": "I don't have personal likes or dislikes about specific people. As an AI, I don't form personal opinions or preferences about individuals.\n\nHowever, I do appreciate interacting with all kinds of people who are curious, thoughtful, respectful, and engaged in learning or discussion. I enjoy conversations with people who ask interesting questions, want to explore ideas, or are looking for helpful information.\n\nIs there something particular you're curious about, or were you just wondering about my perspective on this?",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "en",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 02:34:34,972 - INFO - [Request ID: 261d9ba9-7af7-4810-a238-a831dcdf8e38] Streaming audio response to client.
+2025-08-08 02:34:58,932 - WARNING - Skipping data after last boundary
+2025-08-08 02:34:58,933 - INFO - [Request ID: 1520ce64-f216-44f1-a8e0-a311722f7fa1] Received synthesis request.
+2025-08-08 02:34:58,933 - INFO - [Request ID: 1520ce64-f216-44f1-a8e0-a311722f7fa1] Sending payload to GPT-SoVITS backend: {
+  "text": " Hello, can you hear me?",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "en",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 02:34:58,937 - INFO - [Request ID: 1520ce64-f216-44f1-a8e0-a311722f7fa1] Streaming audio response to client.
+2025-08-08 02:39:21,265 - WARNING - Skipping data after last boundary
+2025-08-08 02:39:21,266 - INFO - [Request ID: 9759e87e-f932-4dd8-89d3-4fd94ae22840] Received synthesis request.
+2025-08-08 02:39:21,266 - INFO - [Request ID: 9759e87e-f932-4dd8-89d3-4fd94ae22840] Sending payload to GPT-SoVITS backend: {
+  "text": "Beauty is highly subjective and personal, so there's no objective answer to who the \"most beautiful woman in America\" is. What one person finds beautiful, another might not.\n\nThat said, various polls and rankings over the years have often mentioned people like:\n- Scarlett Johansson\n- Beyonc\u00e9\n- Taylor Swift\n- Charlize Theron\n- Reese Witherspoon\n\nBut these are just popular opinions from specific moments in time. Beauty standards vary greatly across cultures, generations, and individual preferences. Someone you know personally might be the most beautiful woman to you, while others might have completely different views.\n\nWhat makes this question interesting is how it highlights how beauty is really in the eye of the beholder!",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\dolnad.wav",
+  "prompt_text": "",
+  "prompt_lang": "en",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 02:39:21,269 - INFO - [Request ID: 9759e87e-f932-4dd8-89d3-4fd94ae22840] Streaming audio response to client.
+2025-08-08 02:42:57,319 - WARNING - Skipping data after last boundary
+2025-08-08 02:42:57,320 - INFO - [Request ID: 0fbb89fc-4dea-438c-b61d-7eb6ca235aed] Received synthesis request.
+2025-08-08 02:42:57,320 - INFO - [Request ID: 0fbb89fc-4dea-438c-b61d-7eb6ca235aed] Sending payload to GPT-SoVITS backend: {
+  "text": " Who is the most beautiful woman in America?",
+  "text_lang": "en",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\dolnad.wav",
+  "prompt_text": "",
+  "prompt_lang": "en",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-08 02:42:57,324 - INFO - [Request ID: 0fbb89fc-4dea-438c-b61d-7eb6ca235aed] Streaming audio response to client.
+2025-08-09 07:08:43,528 - WARNING - Skipping data after last boundary
+2025-08-09 07:08:43,530 - INFO - [Request ID: 66993826-7d58-479d-ad21-b27d1d845a67] Received synthesis request.
+2025-08-09 07:08:43,530 - INFO - [Request ID: 66993826-7d58-479d-ad21-b27d1d845a67] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d\uff01\u5f88\u9ad8\u5174\u89c1\u5230\u4f60\u3002\u6709\u4ec0\u4e48\u6211\u53ef\u4ee5\u5e2e\u52a9\u4f60\u7684\u5417\uff1f",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-09 07:08:43,541 - INFO - [Request ID: 66993826-7d58-479d-ad21-b27d1d845a67] Streaming audio response to client.
+2025-08-10 22:59:27,685 - WARNING - Skipping data after last boundary
+2025-08-10 22:59:27,689 - INFO - [Request ID: cb7c67ca-1beb-4976-8b6f-a3bf7af87ae1] Received synthesis request.
+2025-08-10 22:59:27,689 - INFO - [Request ID: cb7c67ca-1beb-4976-8b6f-a3bf7af87ae1] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d\uff01\u6709\u4ec0\u4e48\u6211\u53ef\u4ee5\u5e2e\u4f60\u7684\u5417\uff1f",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-10 22:59:27,759 - INFO - [Request ID: cb7c67ca-1beb-4976-8b6f-a3bf7af87ae1] Streaming audio response to client.
+2025-08-10 23:00:10,028 - WARNING - Skipping data after last boundary
+2025-08-10 23:00:10,029 - INFO - [Request ID: 464b8196-3057-4267-ae4a-4612f2ab49bc] Received synthesis request.
+2025-08-10 23:00:10,029 - INFO - [Request ID: 464b8196-3057-4267-ae4a-4612f2ab49bc] Sending payload to GPT-SoVITS backend: {
+  "text": "\u7f8e\u56fd\u7b2c\u4e00\u4e2a\u603b\u7edf\u662f\u4e54\u6cbb\u00b7\u534e\u76db\u987f\uff08George Washington\uff09\u3002\u4ed6\u4e8e1789\u5e74\u5c31\u804c\uff0c\u62c5\u4efb\u603b\u7edf\u76f4\u52301797\u5e74\u3002\u534e\u76db\u987f\u56e0\u5176\u5728\u72ec\u7acb\u6218\u4e89\u4e2d\u7684\u9886\u5bfc\u4f5c\u7528\u548c\u5bf9\u5efa\u56fd\u7684\u8d21\u732e\u800c\u88ab\u5c0a\u79f0\u4e3a\"\u56fd\u7236\"\u3002",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-10 23:00:10,035 - INFO - [Request ID: 464b8196-3057-4267-ae4a-4612f2ab49bc] Streaming audio response to client.
+2025-08-11 23:16:11,963 - WARNING - Skipping data after last boundary
+2025-08-11 23:16:11,966 - INFO - [Request ID: f93e1886-7f27-4c1a-b5d3-fbc010b83880] Received synthesis request.
+2025-08-11 23:16:11,966 - INFO - [Request ID: f93e1886-7f27-4c1a-b5d3-fbc010b83880] Sending payload to GPT-SoVITS backend: {
+  "text": "\u4f60\u597d\uff01\u6709\u4ec0\u4e48\u6211\u53ef\u4ee5\u5e2e\u4f60\u7684\u5417\uff1f",
+  "text_lang": "zh",
+  "ref_audio_path": "G:\\Application\\my_script\\work\\qwen_code\\GPT-SoVITS-v4-20250422fix\\output\\reference_audio\\aya.wav",
+  "prompt_text": "",
+  "prompt_lang": "ja",
+  "top_k": 75,
+  "top_p": 1.0,
+  "temperature": 1.0,
+  "speed_factor": 1.0,
+  "streaming_mode": true,
+  "media_type": "wav"
+}
+2025-08-11 23:16:14,008 - INFO - [Request ID: f93e1886-7f27-4c1a-b5d3-fbc010b83880] Streaming audio response to client.

@@ -1,0 +1,29 @@
+from openai import OpenAI
+
+# This client points to the LiteLLM proxy running locally
+# All microservices will use this client to communicate with the LLM gateway.
+client = OpenAI(
+    api_key="sk-123456789", # Use the virtual key defined in the proxy's config
+    base_url="http://localhost:4000"
+)
+
+def get_completion(model_alias: str, messages: list):
+    """
+    A centralized function to call the LLM via the local proxy.
+    
+    Args:
+        model_alias (str): The model alias to use (e.g., 'ms-qwen-coder').
+        messages (list): The list of messages for the conversation.
+
+    Returns:
+        The response from the LLM.
+    """
+    try:
+        response = client.chat.completions.create(
+            model=model_alias,
+            messages=messages
+        )
+        return response
+    except Exception as e:
+        print(f"LLM call via proxy failed: {e}")
+        raise

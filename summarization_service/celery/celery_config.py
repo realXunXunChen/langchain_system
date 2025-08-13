@@ -1,0 +1,16 @@
+import os
+
+# Celery Configuration with RabbitMQ as broker
+CELERY_BROKER_URL = 'pyamqp://leaves:cxx159144031@101.132.123.161:5672//'
+CELERY_RESULT_BACKEND = 'rpc://'
+
+# Task settings
+CELERY_TASK_SERIALIZER = 'json'
+CELERY_ACCEPT_CONTENT = ['json']
+CELERY_RESULT_SERIALIZER = 'json'
+CELERY_TIMEZONE = 'UTC'
+CELERY_ENABLE_UTC = True
+
+# Worker settings
+CELERY_WORKER_PREFETCH_MULTIPLIER = 1
+CELERY_TASK_ACKS_LATE = True

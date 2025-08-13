@@ -1,0 +1,54 @@
+2025-08-12 14:15:37,025 - ERROR - parser failed
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 550, in parse
+    self.recv_frame(frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 634, in recv_frame
+    self.send_frame(pong_frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 693, in send_frame
+    raise InvalidState(
+websockets.exceptions.InvalidState: cannot write to a WebSocket in the CLOSING state
+2025-08-12 14:17:59,863 - ERROR - parser failed
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 550, in parse
+    self.recv_frame(frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 634, in recv_frame
+    self.send_frame(pong_frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 693, in send_frame
+    raise InvalidState(
+websockets.exceptions.InvalidState: cannot write to a WebSocket in the CLOSING state
+2025-08-12 14:20:40,364 - ERROR - parser failed
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 550, in parse
+    self.recv_frame(frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 634, in recv_frame
+    self.send_frame(pong_frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 693, in send_frame
+    raise InvalidState(
+websockets.exceptions.InvalidState: cannot write to a WebSocket in the CLOSING state
+2025-08-13 08:07:54,095 - ERROR - parser failed
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 550, in parse
+    self.recv_frame(frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 634, in recv_frame
+    self.send_frame(pong_frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 693, in send_frame
+    raise InvalidState(
+websockets.exceptions.InvalidState: cannot write to a WebSocket in the CLOSING state
+2025-08-13 08:08:43,119 - ERROR - parser failed
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 550, in parse
+    self.recv_frame(frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 634, in recv_frame
+    self.send_frame(pong_frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 693, in send_frame
+    raise InvalidState(
+websockets.exceptions.InvalidState: cannot write to a WebSocket in the CLOSING state
+2025-08-13 08:14:18,607 - ERROR - parser failed
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 550, in parse
+    self.recv_frame(frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 634, in recv_frame
+    self.send_frame(pong_frame)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\websockets\protocol.py", line 693, in send_frame
+    raise InvalidState(
+websockets.exceptions.InvalidState: cannot write to a WebSocket in the CLOSING state

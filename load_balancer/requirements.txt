@@ -1,0 +1,4 @@
+# Core dependencies for load balancer service
+fastapi==0.108.0
+uvicorn[standard]==0.25.0
+aiohttp==3.9.1

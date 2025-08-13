@@ -1,0 +1,35 @@
+# LiteLLM Configuration File for ModelScope
+
+model_list:
+  - model_name: ms-qwen-coder
+    litellm_params:
+      model: openai/Qwen/Qwen3-Coder-480B-A35B-Instruct
+      api_base: https://api-inference.modelscope.cn/v1
+      api_key: ms-574379ba-cd23-4afb-a6a3-44dadccfdac5
+    litellm_proxy_key: sk-123456789 # This is our new virtual key
+
+  - model_name: qwen-local
+    litellm_params:
+      model: ollama/qwen3-coder:latest
+      api_base: http://localhost:11434
+      api_key: "none"
+   
+
+  - model_name: deepseek-online
+    litellm_params:
+      model: deepseek/deepseek-chat
+      api_base: http://localhost:11434
+      api_key: "sk-3dbfcee9e77440b18a218b6f1cb69aeb"
+# Optional: General settings for the proxy
+
+general_settings:
+  master_key: "cxx159144031"
+  database_url: "postgresql://leaves:Cxx159144031@175.24.207.128:5432/litellm?connect_timeout=300"
+
+# Optional: General settings for the proxy
+litellm_settings:
+  set_verbose: true
+
+# Add a list of valid virtual keys that can be used to access the proxy
+virtual_keys:
+  - sk-123456789

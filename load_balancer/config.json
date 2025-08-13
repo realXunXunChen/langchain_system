@@ -1,0 +1,21 @@
+{
+  "load_balancer": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "algorithm": "round_robin"
+  },
+  "services": {
+    "rag_service": [
+      {
+        "url": "http://localhost:8002",
+        "weight": 1
+      }
+    ],
+    "chatbot_service": [
+      {
+        "url": "http://localhost:8008",
+        "weight": 1
+      }
+    ]
+  }
+}

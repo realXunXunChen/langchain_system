@@ -1,0 +1,216 @@
+2025-08-08 00:29:15,752 - chatbot_service - INFO - Initializing Chatbot service...
+2025-08-08 00:30:02,762 - chatbot_service - INFO - Initializing Chatbot service...
+2025-08-08 00:42:30,496 - chatbot_service - INFO - Initializing Chatbot service...
+2025-08-08 00:55:12,084 - chatbot_service - INFO - Initializing Chatbot service...
+2025-08-08 00:55:12,166 - chatbot_service - INFO - Successfully connected to Redis!
+2025-08-08 00:55:12,401 - chatbot_service - INFO - Starting Chatbot service on 0.0.0.0:8008
+2025-08-08 01:08:59,656 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 connected.
+2025-08-08 01:08:59,659 - chatbot_service - INFO - Received from client #7737a4dd-aca2-4384-b56e-5d4964f92b08:  Hello, can you hear me?
+2025-08-08 01:09:19,309 - chatbot_service - INFO - Created new chat history for session: 7737a4dd-aca2-4384-b56e-5d4964f92b08
+2025-08-08 01:09:20,622 - chatbot_service - ERROR - Error in websocket for client #7737a4dd-aca2-4384-b56e-5d4964f92b08: Error code: 502
+Traceback (most recent call last):
+  File "G:\Application\my_script\work\qwen_code\langchain_system\chatbots_service\main.py", line 126, in websocket_endpoint
+    for chunk in response_stream:
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 5611, in stream
+    yield from self.bound.stream(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 5611, in stream
+    yield from self.bound.stream(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 3437, in stream
+    yield from self.transform(iter([input]), config, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 3423, in transform
+    yield from self._transform_stream_with_config(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 2214, in _transform_stream_with_config
+    chunk: Output = context.run(next, iterator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 3385, in _transform
+    yield from final_pipeline
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 5650, in transform
+    yield from self.bound.transform(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 4878, in transform
+    yield from self._transform_stream_with_config(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 2214, in _transform_stream_with_config
+    chunk: Output = context.run(next, iterator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 4857, in _transform
+    for chunk in output.stream(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 5611, in stream
+    yield from self.bound.stream(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 3437, in stream
+    yield from self.transform(iter([input]), config, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 3423, in transform
+    yield from self._transform_stream_with_config(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 2214, in _transform_stream_with_config
+    chunk: Output = context.run(next, iterator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 3385, in _transform
+    yield from final_pipeline
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\runnables\base.py", line 1446, in transform
+    yield from self.stream(final, config, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_core\language_models\chat_models.py", line 522, in stream
+    for chunk in self._stream(input_messages, stop=stop, **kwargs):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\langchain_openai\chat_models\base.py", line 1044, in _stream
+    response = self.client.create(**payload)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\openai\_utils\_utils.py", line 287, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\openai\resources\chat\completions\completions.py", line 1131, in create
+    return self._post(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\openai\_base_client.py", line 1256, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\openai\_base_client.py", line 1044, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.InternalServerError: Error code: 502
+2025-08-08 01:11:31,052 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 connected.
+2025-08-08 01:11:36,462 - chatbot_service - INFO - Chat interaction completed for client #7737a4dd-aca2-4384-b56e-5d4964f92b08 in 5.41 seconds
+2025-08-08 01:11:36,462 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 disconnected.
+2025-08-08 01:12:21,373 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 connected.
+2025-08-08 01:12:21,374 - chatbot_service - INFO - Received from client #7737a4dd-aca2-4384-b56e-5d4964f92b08:  Hello, can you hear me?
+2025-08-08 01:12:22,939 - chatbot_service - INFO - Sending response to client #7737a4dd-aca2-4384-b56e-5d4964f92b08: Yes, I can "hear" you in the sense that I can read and respond to your messages! I'm here and ready to help with whatever you'd like to discuss. What can I assist you with today?
+2025-08-08 01:12:22,955 - chatbot_service - INFO - Chat interaction completed for client #7737a4dd-aca2-4384-b56e-5d4964f92b08 in 1.58 seconds
+2025-08-08 01:12:22,955 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 disconnected.
+2025-08-08 02:31:12,098 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 connected.
+2025-08-08 02:31:12,100 - chatbot_service - INFO - Received from client #7737a4dd-aca2-4384-b56e-5d4964f92b08:  do you like it or not a chump
+2025-08-08 02:31:13,953 - chatbot_service - INFO - Sending response to client #7737a4dd-aca2-4384-b56e-5d4964f92b08: I'm not sure what specific thing you're asking about - could you clarify what "it" refers to? 
+
+As for the second part of your question, I don't think anyone likes being called a chump! Is there something particular you're wondering about or discussing? I'm happy to have a straightforward conversation about whatever topic you have in mind.
+2025-08-08 02:31:34,527 - chatbot_service - INFO - Chat interaction completed for client #7737a4dd-aca2-4384-b56e-5d4964f92b08 in 22.43 seconds
+2025-08-08 02:31:34,528 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 disconnected.
+2025-08-08 02:33:29,859 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 connected.
+2025-08-08 02:33:29,860 - chatbot_service - INFO - Received from client #7737a4dd-aca2-4384-b56e-5d4964f92b08: do you like dolnad trump
+2025-08-08 02:33:31,801 - chatbot_service - INFO - Sending response to client #7737a4dd-aca2-4384-b56e-5d4964f92b08: I don't have personal political preferences or feelings about political figures. As an AI assistant, I aim to be helpful and respectful to all users regardless of their political views.
+
+If you're interested in discussing politics, current events, or have questions about political processes, I'm happy to provide factual information or help you think through topics in a constructive way. Is there something specific you'd like to know about or discuss?
+2025-08-08 02:33:31,817 - chatbot_service - INFO - Chat interaction completed for client #7737a4dd-aca2-4384-b56e-5d4964f92b08 in 1.96 seconds
+2025-08-08 02:33:31,817 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 disconnected.
+2025-08-08 02:34:32,682 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 connected.
+2025-08-08 02:34:32,683 - chatbot_service - INFO - Received from client #7737a4dd-aca2-4384-b56e-5d4964f92b08: which  people do you like
+2025-08-08 02:34:34,948 - chatbot_service - INFO - Sending response to client #7737a4dd-aca2-4384-b56e-5d4964f92b08: I don't have personal likes or dislikes about specific people. As an AI, I don't form personal opinions or preferences about individuals.
+
+However, I do appreciate interacting with all kinds of people who are curious, thoughtful, respectful, and engaged in learning or discussion. I enjoy conversations with people who ask interesting questions, want to explore ideas, or are looking for helpful information.
+
+Is there something particular you're curious about, or were you just wondering about my perspective on this?
+2025-08-08 02:34:34,962 - chatbot_service - INFO - Chat interaction completed for client #7737a4dd-aca2-4384-b56e-5d4964f92b08 in 2.28 seconds
+2025-08-08 02:34:34,963 - chatbot_service - INFO - Client #7737a4dd-aca2-4384-b56e-5d4964f92b08 disconnected.
+2025-08-08 02:38:37,082 - chatbot_service - INFO - Client #163c6d9b-810a-4a8b-99d9-ce8454fb2b07 connected.
+2025-08-08 02:38:37,083 - chatbot_service - INFO - Received from client #163c6d9b-810a-4a8b-99d9-ce8454fb2b07:  Who is the most beautiful woman in America?
+2025-08-08 02:38:57,391 - chatbot_service - INFO - Created new chat history for session: 163c6d9b-810a-4a8b-99d9-ce8454fb2b07
+2025-08-08 02:39:21,239 - chatbot_service - INFO - Sending response to client #163c6d9b-810a-4a8b-99d9-ce8454fb2b07: Beauty is highly subjective and personal, so there's no objective answer to who the "most beautiful woman in America" is. What one person finds beautiful, another might not.
+
+That said, various polls and rankings over the years have often mentioned people like:
+- Scarlett Johansson
+- Beyonc¨¦
+- Taylor Swift
+- Charlize Theron
+- Reese Witherspoon
+
+But these are just popular opinions from specific moments in time. Beauty standards vary greatly across cultures, generations, and individual preferences. Someone you know personally might be the most beautiful woman to you, while others might have completely different views.
+
+What makes this question interesting is how it highlights how beauty is really in the eye of the beholder!
+2025-08-08 02:39:21,258 - chatbot_service - INFO - Chat interaction completed for client #163c6d9b-810a-4a8b-99d9-ce8454fb2b07 in 44.17 seconds
+2025-08-08 02:39:21,258 - chatbot_service - INFO - Client #163c6d9b-810a-4a8b-99d9-ce8454fb2b07 disconnected.
+2025-08-09 03:12:09,176 - chatbot_service - INFO - Client #test_user_1 connected.
+2025-08-09 03:12:09,177 - chatbot_service - INFO - Received from client #test_user_1: Hello, what is your name?
+2025-08-09 03:12:09,252 - chatbot_service - INFO - Loaded chat history for session: test_user_1
+2025-08-09 03:12:11,159 - chatbot_service - INFO - Sending response to client #test_user_1: Hello! My name is Qwen. I'm a large language model developed by Tongyi Lab. How can I assist you today?
+2025-08-09 03:12:11,173 - chatbot_service - INFO - Chat interaction completed for client #test_user_1 in 2.00 seconds
+2025-08-09 03:12:11,174 - chatbot_service - INFO - Received from client #test_user_1: Can you tell me a joke?
+2025-08-09 03:12:12,705 - chatbot_service - INFO - Chat interaction completed for client #test_user_1 in 1.53 seconds
+2025-08-09 03:12:12,706 - chatbot_service - INFO - Received from client #test_user_1: That's funny! What else can you do?
+2025-08-09 03:12:16,548 - chatbot_service - INFO - Chat interaction completed for client #test_user_1 in 3.84 seconds
+2025-08-09 03:12:16,549 - chatbot_service - INFO - Client #test_user_1 disconnected.
+2025-08-09 04:19:23,205 - chatbot_service - INFO - Initializing Chatbot service...
+2025-08-09 04:19:23,283 - chatbot_service - INFO - Successfully connected to Redis!
+2025-08-09 04:19:23,600 - chatbot_service - INFO - Starting Chatbot service on 0.0.0.0:8008
+2025-08-09 04:20:01,793 - chatbot_service - INFO - Client #test_user_1 connected.
+2025-08-09 04:20:01,795 - chatbot_service - INFO - Received from client #test_user_1: Hello, what is your name?
+2025-08-09 04:20:01,819 - chatbot_service - INFO - Loaded chat history for session: test_user_1
+2025-08-09 04:20:21,748 - chatbot_service - ERROR - Error in websocket for client #test_user_1: Authentication required.
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 127, in reconnect_on_error
+    yield
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 177, in _consume_from
+    self._pubsub.subscribe(key)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\client.py", line 1034, in subscribe
+    ret_val = self.execute_command("SUBSCRIBE", *new_channels.keys())
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\client.py", line 864, in execute_command
+    self.connection = self.connection_pool.get_connection()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\utils.py", line 191, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 1530, in get_connection
+    connection.connect()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 379, in connect
+    self.connect_check_health(check_health=True)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 397, in connect_check_health
+    self.on_connect_check_health(check_health=check_health)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 517, in on_connect_check_health
+    self.read_response()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 644, in read_response
+    response = self._parser.read_response(disable_decoding=disable_decoding)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\_parsers\resp2.py", line 15, in read_response
+    result = self._read_response(disable_decoding=disable_decoding)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\_parsers\resp2.py", line 38, in _read_response
+    raise error
+redis.exceptions.AuthenticationError: Authentication required.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\kombu\connection.py", line 472, in _reraise_as_library_errors
+    yield
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\app\base.py", line 929, in send_task
+    self.backend.on_task_call(P, task_id)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 378, in on_task_call
+    self.result_consumer.consume_from(task_id)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 169, in consume_from
+    return self.start(task_id)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 147, in start
+    self._consume_from(initial_task_id)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 176, in _consume_from
+    with self.reconnect_on_error():
+  File "C:\Users\111\miniconda3\envs\ai\lib\contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 130, in reconnect_on_error
+    self._ensure(self._reconnect_pubsub, ())
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 389, in ensure
+    return retry_over_time(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\kombu\utils\functional.py", line 318, in retry_over_time
+    return fun(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\backends\redis.py", line 106, in _reconnect_pubsub
+    metas = self.backend.client.mget(self.subscribed_to)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\commands\core.py", line 1994, in mget
+    return self.execute_command("MGET", *args, **options)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\client.py", line 623, in execute_command
+    return self._execute_command(*args, **options)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\client.py", line 629, in _execute_command
+    conn = self.connection or pool.get_connection()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\utils.py", line 191, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 1530, in get_connection
+    connection.connect()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 379, in connect
+    self.connect_check_health(check_health=True)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 397, in connect_check_health
+    self.on_connect_check_health(check_health=check_health)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 517, in on_connect_check_health
+    self.read_response()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\connection.py", line 644, in read_response
+    response = self._parser.read_response(disable_decoding=disable_decoding)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\_parsers\resp2.py", line 15, in read_response
+    result = self._read_response(disable_decoding=disable_decoding)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\redis\_parsers\resp2.py", line 38, in _read_response
+    raise error
+redis.exceptions.AuthenticationError: Authentication required.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "G:\Application\my_script\work\qwen_code\langchain_system\chatbots_service\main.py", line 148, in websocket_endpoint
+    task = process_chat_message.delay(client_id, user_message, history_messages)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\app\task.py", line 444, in delay
+    return self.apply_async(args, kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\app\task.py", line 601, in apply_async
+    return app.send_task(
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\celery\app\base.py", line 927, in send_task
+    with P.connection._reraise_as_library_errors():
+  File "C:\Users\111\miniconda3\envs\ai\lib\contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\kombu\connection.py", line 476, in _reraise_as_library_errors
+    raise ConnectionError(str(exc)) from exc
+kombu.exceptions.OperationalError: Authentication required.
+2025-08-09 07:07:09,668 - chatbot_service - INFO - Initializing Chatbot service...

@@ -1,0 +1,340 @@
+2025-08-13 08:04:51,618 - summarization_consumer - INFO - Initializing Summarization MQ Consumer...
+2025-08-13 08:04:51,618 - summarization_consumer - INFO - Log file location: G:\Application\my_script\work\qwen_code\langchain_system\summarization_service\logs\summarization_consumer.log
+2025-08-13 08:04:51,882 - pika.adapters.utils.connection_workflow - INFO - Pika version 1.3.2 connecting to ('101.132.123.161', 5672)
+2025-08-13 08:04:51,896 - pika.adapters.utils.io_services_utils - INFO - Socket connected: <socket.socket fd=2616, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 58812), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:04:51,896 - pika.adapters.utils.connection_workflow - INFO - Streaming transport linked up: (<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A51FC0>, _StreamingProtocolShim: <SelectConnection PROTOCOL transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A51FC0> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>).
+2025-08-13 08:04:51,953 - pika.adapters.utils.connection_workflow - INFO - AMQPConnector - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A51FC0> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:04:51,953 - pika.adapters.utils.connection_workflow - INFO - AMQPConnectionWorkflow - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A51FC0> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:04:51,953 - pika.adapters.blocking_connection - INFO - Connection workflow succeeded: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A51FC0> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:04:51,953 - pika.adapters.blocking_connection - INFO - Created channel=1
+2025-08-13 08:04:52,006 - summarization_consumer - INFO - Successfully connected to RabbitMQ as summarization consumer
+2025-08-13 08:04:52,006 - summarization_consumer - INFO - Summarization MQ consumer started successfully
+2025-08-13 08:04:52,035 - summarization_consumer - INFO - Started consuming summarization messages. Waiting for requests...
+2025-08-13 08:08:01,701 - summarization_consumer - INFO - Processing summarization request 3dc057d1-f3a7-4b7c-9c66-afa508b3f0ad, text length: 932
+2025-08-13 08:08:01,701 - summarization_consumer - INFO - Props: reply_to=amq.gen-zqUFKedmwRr4cStOB_OgVQ, correlation_id=3dc057d1-f3a7-4b7c-9c66-afa508b3f0ad
+2025-08-13 08:08:01,701 - summarization_consumer - INFO - Calling LLM with model_alias: qwen-local
+2025-08-13 08:08:43,090 - httpx - INFO - HTTP Request: POST http://localhost:4000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-13 08:08:43,102 - summarization_consumer - INFO - the result of summary is 《Hamidashi Creative》（又称《富婆妹》）是一款Galgame游戏，其中的女主角常磐华乃是玩家印象极为深刻的角色之一。她原本梦想成为声优，却因被同学嘲笑而改行成为画师，并凭借才华成为知名插画师，作品价值百万日元。
+
+华乃性格独立自强、外表清纯但内心火爆，有着强烈的自我主张和不输男性的个性。她在游戏中与男主的感情发展较为复杂：起初两人关系暧昧，差点“冲动”，后因男主的某些行为而生气，甚至一度拒绝交往。尽管如此，她最终还是与男主走到了一起。
+
+她的剧情线非常感人且充满张力，尤其是面对家庭变故和情感冲突时表现出的坚强与脆弱并存的形象令人动容。她在校园祭上用巨额存款反击他人质疑，成为“富婆传说”；在学姐线中又展现出善良、支持他人的美好品质。
+
+作者强烈推荐玩家体验华乃线，认为她是一个极具魅力的角色，不要被她的暴躁外表所迷惑。
+2025-08-13 08:08:43,102 - summarization_consumer - INFO - Sending response to reply_to queue: amq.gen-zqUFKedmwRr4cStOB_OgVQ with correlation_id: 3dc057d1-f3a7-4b7c-9c66-afa508b3f0ad
+2025-08-13 08:08:43,102 - summarization_consumer - INFO - Sent response for request 3dc057d1-f3a7-4b7c-9c66-afa508b3f0ad to queue amq.gen-zqUFKedmwRr4cStOB_OgVQ
+2025-08-13 08:08:43,102 - summarization_consumer - INFO - Processed summarization request 3dc057d1-f3a7-4b7c-9c66-afa508b3f0ad in 41.40 seconds
+2025-08-13 08:09:10,542 - summarization_consumer - INFO - Processing summarization request 4fe36d4b-d301-4518-8aab-1f36fe55ed1f, text length: 467
+2025-08-13 08:09:10,544 - summarization_consumer - INFO - Props: reply_to=amq.gen-zqUFKedmwRr4cStOB_OgVQ, correlation_id=4fe36d4b-d301-4518-8aab-1f36fe55ed1f
+2025-08-13 08:09:10,544 - summarization_consumer - INFO - Calling LLM with model_alias: qwen-local
+2025-08-13 08:09:23,189 - httpx - INFO - HTTP Request: POST http://localhost:4000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-13 08:09:23,190 - summarization_consumer - INFO - the result of summary is 这篇文本是作者karory对一部漫画作品的推荐评价。主要内容包括：
+
+**画风特点：**
+- 主角妹妹的画风很受欢迎，作者特别喜欢
+- 采用上色明暗对比强烈的技法，头发有反光效果，显得清新自然
+- 线条处理有棱角感，直线直，圆线圆，对比鲜明，整体感觉干净舒适
+
+**发型偏好：**
+- 虽然一般不喜欢双马尾，但特别喜欢本作妹妹的双马尾造型
+- 型号是头部以上看不出马尾，从肩部开始才明显分叉，马尾上还系蝴蝶结的设计
+- 也喜欢像梓川枫那样的鬓角垂下马尾的发型
+
+**个人感受：**
+- 作者认为这个角色在作画各方面都很吸引自己，所以推荐给大家
+- 还提到自己想买mjd娃娃来研究各种发型，但担心被男性身份被人嘲笑
+
+总的来说，这是一篇基于个人审美偏好对漫画角色画风和造型的推荐文。
+2025-08-13 08:09:23,190 - summarization_consumer - INFO - Sending response to reply_to queue: amq.gen-zqUFKedmwRr4cStOB_OgVQ with correlation_id: 4fe36d4b-d301-4518-8aab-1f36fe55ed1f
+2025-08-13 08:09:23,190 - summarization_consumer - INFO - Sent response for request 4fe36d4b-d301-4518-8aab-1f36fe55ed1f to queue amq.gen-zqUFKedmwRr4cStOB_OgVQ
+2025-08-13 08:09:23,191 - summarization_consumer - INFO - Processed summarization request 4fe36d4b-d301-4518-8aab-1f36fe55ed1f in 12.65 seconds
+2025-08-13 08:13:48,635 - summarization_consumer - INFO - Processing summarization request 1a1d4d98-f0bc-49bd-a12e-a46335ac7add, text length: 325
+2025-08-13 08:13:48,635 - summarization_consumer - INFO - Props: reply_to=amq.gen-zqUFKedmwRr4cStOB_OgVQ, correlation_id=1a1d4d98-f0bc-49bd-a12e-a46335ac7add
+2025-08-13 08:13:48,636 - summarization_consumer - INFO - Calling LLM with model_alias: qwen-local
+2025-08-13 08:14:18,587 - httpx - INFO - HTTP Request: POST http://localhost:4000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-13 08:14:18,588 - summarization_consumer - INFO - the result of summary is 这段文本描述了一个基于AI的自动化程序架构和工作流程：
+
+**核心功能：**
+- AI通过日志获取程序运行信息
+- 通过截图或代码工具获取UI视觉信息
+- 使用autogui等工具执行鼠标交互操作
+
+**工具需求：**
+- 各类功能工具（如打包成exe的工具、文件操作工具等）
+
+**程序运行判断方法：**
+- 启动程序后通过日志查看或写测试文件来确认运行状态
+
+**服务文件架构：**
+主要包含：main.py主程序、other_demand.py其他需求模块、test测试目录、logs日志目录、images图片目录、start.bat启动脚本、test.bat测试脚本、lessons.md学习文档、readme.md说明文档、requirements.txt依赖文件
+
+整体体现了AI自动化程序的完整开发架构和实现思路。
+2025-08-13 08:14:18,588 - summarization_consumer - INFO - Sending response to reply_to queue: amq.gen-zqUFKedmwRr4cStOB_OgVQ with correlation_id: 1a1d4d98-f0bc-49bd-a12e-a46335ac7add
+2025-08-13 08:14:18,588 - summarization_consumer - INFO - Sent response for request 1a1d4d98-f0bc-49bd-a12e-a46335ac7add to queue amq.gen-zqUFKedmwRr4cStOB_OgVQ
+2025-08-13 08:14:18,588 - summarization_consumer - INFO - Processed summarization request 1a1d4d98-f0bc-49bd-a12e-a46335ac7add in 29.95 seconds
+2025-08-13 08:20:11,134 - pika.adapters.utils.io_services_utils - ERROR - _AsyncBaseTransport._consume() failed, aborting connection: error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); sock=<socket.socket fd=2616, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 58812), raddr=('101.132.123.161', 5672)>; Caller's stack:
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-08-13 08:20:11,135 - pika.adapters.utils.io_services_utils - INFO - _AsyncTransportBase._initate_abort(): Initiating abrupt asynchronous transport shutdown: state=1; error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); <socket.socket fd=2616, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 58812), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:20:11,135 - pika.adapters.utils.io_services_utils - INFO - Deactivating transport: state=1; <socket.socket fd=2616, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 58812), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:20:11,135 - pika.adapters.base_connection - ERROR - connection_lost: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:20:11,135 - pika.connection - INFO - AMQP stack terminated, failed to connect, or aborted: opened=True, error-arg=StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",); pending-error=None
+2025-08-13 08:20:11,136 - pika.connection - INFO - Stack terminated due to StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:20:11,136 - pika.adapters.utils.io_services_utils - INFO - Closing transport socket and unlinking: state=2; <socket.socket fd=2616, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 58812), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:20:11,136 - pika.adapters.blocking_connection - ERROR - Unexpected connection close detected: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:20:11,136 - summarization_consumer - ERROR - Error in summarization consumer: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+Traceback (most recent call last):
+  File "G:\Application\my_script\work\qwen_code\langchain_system\summarization_service\summarization_consumer.py", line 198, in start_consuming
+    self.channel.start_consuming()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 842, in process_data_events
+    self._flush_output(common_terminator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 523, in _flush_output
+    raise self._closed_result.value.error
+pika.exceptions.StreamLostError: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+2025-08-13 08:20:11,146 - summarization_consumer - INFO - Retrying in 5 seconds... (1/5)
+2025-08-13 08:20:16,154 - summarization_consumer - INFO - Reconnecting to RabbitMQ...
+2025-08-13 08:20:16,156 - pika.adapters.utils.connection_workflow - INFO - Pika version 1.3.2 connecting to ('101.132.123.161', 5672)
+2025-08-13 08:20:16,172 - pika.adapters.utils.io_services_utils - INFO - Socket connected: <socket.socket fd=2796, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 64470), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:20:16,173 - pika.adapters.utils.connection_workflow - INFO - Streaming transport linked up: (<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13190>, _StreamingProtocolShim: <SelectConnection PROTOCOL transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13190> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>).
+2025-08-13 08:20:16,221 - pika.adapters.utils.connection_workflow - INFO - AMQPConnector - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13190> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:20:16,221 - pika.adapters.utils.connection_workflow - INFO - AMQPConnectionWorkflow - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13190> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:20:16,221 - pika.adapters.blocking_connection - INFO - Connection workflow succeeded: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13190> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:20:16,222 - pika.adapters.blocking_connection - INFO - Created channel=1
+2025-08-13 08:20:16,280 - summarization_consumer - INFO - Successfully connected to RabbitMQ as summarization consumer
+2025-08-13 08:20:16,295 - summarization_consumer - INFO - Started consuming summarization messages. Waiting for requests...
+2025-08-13 08:25:35,383 - pika.adapters.utils.io_services_utils - ERROR - _AsyncBaseTransport._consume() failed, aborting connection: error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); sock=<socket.socket fd=2796, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 64470), raddr=('101.132.123.161', 5672)>; Caller's stack:
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-08-13 08:25:35,385 - pika.adapters.utils.io_services_utils - INFO - _AsyncTransportBase._initate_abort(): Initiating abrupt asynchronous transport shutdown: state=1; error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); <socket.socket fd=2796, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 64470), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:25:35,385 - pika.adapters.utils.io_services_utils - INFO - Deactivating transport: state=1; <socket.socket fd=2796, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 64470), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:25:35,386 - pika.adapters.base_connection - ERROR - connection_lost: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:25:35,386 - pika.connection - INFO - AMQP stack terminated, failed to connect, or aborted: opened=True, error-arg=StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",); pending-error=None
+2025-08-13 08:25:35,387 - pika.connection - INFO - Stack terminated due to StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:25:35,388 - pika.adapters.utils.io_services_utils - INFO - Closing transport socket and unlinking: state=2; <socket.socket fd=2796, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 64470), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:25:35,389 - pika.adapters.blocking_connection - ERROR - Unexpected connection close detected: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:25:35,390 - summarization_consumer - ERROR - Error in summarization consumer: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+Traceback (most recent call last):
+  File "G:\Application\my_script\work\qwen_code\langchain_system\summarization_service\summarization_consumer.py", line 198, in start_consuming
+    self.channel.start_consuming()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 842, in process_data_events
+    self._flush_output(common_terminator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 523, in _flush_output
+    raise self._closed_result.value.error
+pika.exceptions.StreamLostError: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+2025-08-13 08:25:35,390 - summarization_consumer - INFO - Retrying in 5 seconds... (2/5)
+2025-08-13 08:25:40,405 - summarization_consumer - INFO - Reconnecting to RabbitMQ...
+2025-08-13 08:25:40,409 - pika.adapters.utils.connection_workflow - INFO - Pika version 1.3.2 connecting to ('101.132.123.161', 5672)
+2025-08-13 08:25:40,425 - pika.adapters.utils.io_services_utils - INFO - Socket connected: <socket.socket fd=2740, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 53698), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:25:40,427 - pika.adapters.utils.connection_workflow - INFO - Streaming transport linked up: (<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13940>, _StreamingProtocolShim: <SelectConnection PROTOCOL transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13940> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>).
+2025-08-13 08:25:40,475 - pika.adapters.utils.connection_workflow - INFO - AMQPConnector - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13940> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:25:40,476 - pika.adapters.utils.connection_workflow - INFO - AMQPConnectionWorkflow - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13940> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:25:40,476 - pika.adapters.blocking_connection - INFO - Connection workflow succeeded: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13940> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:25:40,477 - pika.adapters.blocking_connection - INFO - Created channel=1
+2025-08-13 08:25:40,536 - summarization_consumer - INFO - Successfully connected to RabbitMQ as summarization consumer
+2025-08-13 08:25:40,551 - summarization_consumer - INFO - Started consuming summarization messages. Waiting for requests...
+2025-08-13 08:30:59,661 - pika.adapters.utils.io_services_utils - ERROR - _AsyncBaseTransport._consume() failed, aborting connection: error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); sock=<socket.socket fd=2740, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 53698), raddr=('101.132.123.161', 5672)>; Caller's stack:
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-08-13 08:30:59,663 - pika.adapters.utils.io_services_utils - INFO - _AsyncTransportBase._initate_abort(): Initiating abrupt asynchronous transport shutdown: state=1; error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); <socket.socket fd=2740, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 53698), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:30:59,663 - pika.adapters.utils.io_services_utils - INFO - Deactivating transport: state=1; <socket.socket fd=2740, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 53698), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:30:59,666 - pika.adapters.base_connection - ERROR - connection_lost: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:30:59,666 - pika.connection - INFO - AMQP stack terminated, failed to connect, or aborted: opened=True, error-arg=StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",); pending-error=None
+2025-08-13 08:30:59,666 - pika.connection - INFO - Stack terminated due to StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:30:59,668 - pika.adapters.utils.io_services_utils - INFO - Closing transport socket and unlinking: state=2; <socket.socket fd=2740, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 53698), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:30:59,668 - pika.adapters.blocking_connection - ERROR - Unexpected connection close detected: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:30:59,668 - summarization_consumer - ERROR - Error in summarization consumer: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+Traceback (most recent call last):
+  File "G:\Application\my_script\work\qwen_code\langchain_system\summarization_service\summarization_consumer.py", line 198, in start_consuming
+    self.channel.start_consuming()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 842, in process_data_events
+    self._flush_output(common_terminator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 523, in _flush_output
+    raise self._closed_result.value.error
+pika.exceptions.StreamLostError: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+2025-08-13 08:30:59,668 - summarization_consumer - INFO - Retrying in 5 seconds... (3/5)
+2025-08-13 08:31:04,668 - summarization_consumer - INFO - Reconnecting to RabbitMQ...
+2025-08-13 08:31:04,670 - pika.adapters.utils.connection_workflow - INFO - Pika version 1.3.2 connecting to ('101.132.123.161', 5672)
+2025-08-13 08:31:04,684 - pika.adapters.utils.io_services_utils - INFO - Socket connected: <socket.socket fd=2812, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 62767), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:31:04,684 - pika.adapters.utils.connection_workflow - INFO - Streaming transport linked up: (<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A52320>, _StreamingProtocolShim: <SelectConnection PROTOCOL transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A52320> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>).
+2025-08-13 08:31:04,731 - pika.adapters.utils.connection_workflow - INFO - AMQPConnector - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A52320> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:31:04,731 - pika.adapters.utils.connection_workflow - INFO - AMQPConnectionWorkflow - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A52320> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:31:04,731 - pika.adapters.blocking_connection - INFO - Connection workflow succeeded: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686A52320> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:31:04,731 - pika.adapters.blocking_connection - INFO - Created channel=1
+2025-08-13 08:31:04,801 - summarization_consumer - INFO - Successfully connected to RabbitMQ as summarization consumer
+2025-08-13 08:31:04,816 - summarization_consumer - INFO - Started consuming summarization messages. Waiting for requests...
+2025-08-13 08:36:23,904 - pika.adapters.utils.io_services_utils - ERROR - _AsyncBaseTransport._consume() failed, aborting connection: error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); sock=<socket.socket fd=2812, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 62767), raddr=('101.132.123.161', 5672)>; Caller's stack:
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-08-13 08:36:23,905 - pika.adapters.utils.io_services_utils - INFO - _AsyncTransportBase._initate_abort(): Initiating abrupt asynchronous transport shutdown: state=1; error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); <socket.socket fd=2812, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 62767), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:36:23,906 - pika.adapters.utils.io_services_utils - INFO - Deactivating transport: state=1; <socket.socket fd=2812, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 62767), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:36:23,906 - pika.adapters.base_connection - ERROR - connection_lost: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:36:23,906 - pika.connection - INFO - AMQP stack terminated, failed to connect, or aborted: opened=True, error-arg=StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",); pending-error=None
+2025-08-13 08:36:23,907 - pika.connection - INFO - Stack terminated due to StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:36:23,907 - pika.adapters.utils.io_services_utils - INFO - Closing transport socket and unlinking: state=2; <socket.socket fd=2812, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 62767), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:36:23,908 - pika.adapters.blocking_connection - ERROR - Unexpected connection close detected: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:36:23,908 - summarization_consumer - ERROR - Error in summarization consumer: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+Traceback (most recent call last):
+  File "G:\Application\my_script\work\qwen_code\langchain_system\summarization_service\summarization_consumer.py", line 198, in start_consuming
+    self.channel.start_consuming()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 842, in process_data_events
+    self._flush_output(common_terminator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 523, in _flush_output
+    raise self._closed_result.value.error
+pika.exceptions.StreamLostError: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+2025-08-13 08:36:23,909 - summarization_consumer - INFO - Retrying in 5 seconds... (4/5)
+2025-08-13 08:36:28,922 - summarization_consumer - INFO - Reconnecting to RabbitMQ...
+2025-08-13 08:36:28,925 - pika.adapters.utils.connection_workflow - INFO - Pika version 1.3.2 connecting to ('101.132.123.161', 5672)
+2025-08-13 08:36:28,941 - pika.adapters.utils.io_services_utils - INFO - Socket connected: <socket.socket fd=2744, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 59129), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:36:28,943 - pika.adapters.utils.connection_workflow - INFO - Streaming transport linked up: (<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13820>, _StreamingProtocolShim: <SelectConnection PROTOCOL transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13820> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>).
+2025-08-13 08:36:28,990 - pika.adapters.utils.connection_workflow - INFO - AMQPConnector - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13820> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:36:28,991 - pika.adapters.utils.connection_workflow - INFO - AMQPConnectionWorkflow - reporting success: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13820> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:36:28,991 - pika.adapters.blocking_connection - INFO - Connection workflow succeeded: <SelectConnection OPEN transport=<pika.adapters.utils.io_services_utils._AsyncPlaintextTransport object at 0x0000016686B13820> params=<ConnectionParameters host=101.132.123.161 port=5672 virtual_host=/ ssl=False>>
+2025-08-13 08:36:28,992 - pika.adapters.blocking_connection - INFO - Created channel=1
+2025-08-13 08:36:29,051 - summarization_consumer - INFO - Successfully connected to RabbitMQ as summarization consumer
+2025-08-13 08:36:29,067 - summarization_consumer - INFO - Started consuming summarization messages. Waiting for requests...
+2025-08-13 08:41:48,156 - pika.adapters.utils.io_services_utils - ERROR - _AsyncBaseTransport._consume() failed, aborting connection: error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); sock=<socket.socket fd=2744, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 59129), raddr=('101.132.123.161', 5672)>; Caller's stack:
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 1047, in _on_socket_readable
+    self._consume()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 791, in _consume
+    data = self._sigint_safe_recv(self._sock, self._MAX_RECV_BYTES)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 79, in retry_sigint_wrap
+    return func(*args, **kwargs)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\utils\io_services_utils.py", line 846, in _sigint_safe_recv
+    return sock.recv(max_bytes)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-08-13 08:41:48,158 - pika.adapters.utils.io_services_utils - INFO - _AsyncTransportBase._initate_abort(): Initiating abrupt asynchronous transport shutdown: state=1; error=ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None); <socket.socket fd=2744, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 59129), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:41:48,159 - pika.adapters.utils.io_services_utils - INFO - Deactivating transport: state=1; <socket.socket fd=2744, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 59129), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:41:48,160 - pika.adapters.base_connection - ERROR - connection_lost: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:41:48,160 - pika.connection - INFO - AMQP stack terminated, failed to connect, or aborted: opened=True, error-arg=StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",); pending-error=None
+2025-08-13 08:41:48,162 - pika.connection - INFO - Stack terminated due to StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:41:48,163 - pika.adapters.utils.io_services_utils - INFO - Closing transport socket and unlinking: state=2; <socket.socket fd=2744, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('192.168.2.102', 59129), raddr=('101.132.123.161', 5672)>
+2025-08-13 08:41:48,163 - pika.adapters.blocking_connection - ERROR - Unexpected connection close detected: StreamLostError: ("Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)",)
+2025-08-13 08:41:48,163 - summarization_consumer - ERROR - Error in summarization consumer: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+Traceback (most recent call last):
+  File "G:\Application\my_script\work\qwen_code\langchain_system\summarization_service\summarization_consumer.py", line 198, in start_consuming
+    self.channel.start_consuming()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 842, in process_data_events
+    self._flush_output(common_terminator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 523, in _flush_output
+    raise self._closed_result.value.error
+pika.exceptions.StreamLostError: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+2025-08-13 08:41:48,164 - summarization_consumer - ERROR - Max retries reached. Exiting.
+2025-08-13 08:41:48,164 - summarization_consumer - ERROR - Error in MQ consumer: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+2025-08-13 08:41:48,165 - summarization_consumer - ERROR - Traceback (most recent call last):
+  File "G:\Application\my_script\work\qwen_code\langchain_system\summarization_service\summarization_consumer.py", line 234, in main
+    consumer.start_consuming()
+  File "G:\Application\my_script\work\qwen_code\langchain_system\summarization_service\summarization_consumer.py", line 198, in start_consuming
+    self.channel.start_consuming()
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 842, in process_data_events
+    self._flush_output(common_terminator)
+  File "C:\Users\111\miniconda3\envs\ai\lib\site-packages\pika\adapters\blocking_connection.py", line 523, in _flush_output
+    raise self._closed_result.value.error
+pika.exceptions.StreamLostError: Stream connection lost: ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None)
+
